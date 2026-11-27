@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-0f1bc2bda56b",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For Chosun University, what was its score on \"Influence Rank\" in 2015?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-ba47920b4be5",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the university and country which had the highest number of international students in 2015."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-bb5b8c14d870",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the University of Southampton in 2015, on which criteria did it score the best?"
+        }
+      ]
+    }
+  }
+]

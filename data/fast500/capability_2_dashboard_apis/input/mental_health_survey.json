@@ -1,0 +1,236 @@
+[
+  {
+    "uuid": "bda6fb7cb839-7d9932512489",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average age of the survey respondents in the United States?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-316c8cdc5ab6",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many female users were surveyed in the mental health survey for 2017 in the state of Nebraska?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-8fce4338fc18",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users believed that their productivity is ever affected by a mental health issue overall?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-83f9c6f2dbcc",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many respondents of the mental health survey were diagnosed with 'Substance Use Disorder'?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-c0fb05e68632",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of the the users who would bring up a mental health issue with a potential employer in an interview?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-3b64404b3e74",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users answered the question \"Overall, how much importance does your employer place on physical health?\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-7accac6121fa",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many questions in 2014's survey had more than 200 answers?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-16f45e4a3378",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the top three popular responses to the question of the survey in 2017 with the question ID no.85."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-45d3b57c6340",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among respondents who participated in the survey in 2016, what percentage had a mental health disorder in the past?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-52ea49635ca4",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Betweeen 2016 to 2019, which year recorded the highest number of people with mental illness?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-4c35784c2e36",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users answered the question No.20?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-8c6e00b01971",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many respondents who participated in the survey in 2014 work remotely at least 50% of the time?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-f9568db03bbc",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of respondents per survey between 2014 and 2019?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-11fd7285cd72",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many times more for the number of users who took the \"mental health survey for 2017\" than \"mental health survey for 2018\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-1c96d861fedc",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users participated in the mental health survey for 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-bf55040cb078",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the ages of the oldest and youngest user that were surveyed? Indicate their user id."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-2a382be1fc01",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many questions did user No.5 answer?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-63cad964b762",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the number of questions that were asked in the \"mental health survey for 2018\"."
+        }
+      ]
+    }
+  }
+]

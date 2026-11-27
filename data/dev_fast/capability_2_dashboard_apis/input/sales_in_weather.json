@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "4bbb5c2b3439-3482488f4894",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many units of item no.9 were sold in store no.1 in total in January, 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-1ecbbe51abb4",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On how many days with the max temperature over 90 did the sale of item no.5 in store no.3 exceed 100?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-c091e749cd3b",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many stores are in weather station 12?"
+        }
+      ]
+    }
+  }
+]

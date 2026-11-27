@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-0076de334f41",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the ID of the Publications Rank criteria?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-829af4c0a9cb",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which university had the highest reputation in 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-004f6f2ae35b",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average score of university ID 79 between year 2013 to 2015."
+        }
+      ]
+    }
+  }
+]

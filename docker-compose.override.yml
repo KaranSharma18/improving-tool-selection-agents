@@ -1,0 +1,6 @@
+# Added by fix_cap1_train.sh — lets capability 1 use train-split tool universes.
+# Remove (or run fix_cap1_train.sh --undo) to go back to the image's built-in mapping.
+services:
+  capability_1_bi_apis:
+    volumes:
+      - ./environment/configs/mcp_tool_universe_id_mapping.yaml:/app/environment/configs/mcp_tool_universe_id_mapping.yaml:ro

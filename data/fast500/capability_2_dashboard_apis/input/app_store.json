@@ -1,0 +1,106 @@
+[
+  {
+    "uuid": "08a8a30623c3-aead7afbe66e",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which apps have multiple genres and what is the total sentiment subjectivity of these apps?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-5c05df05d843",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage for free application with a rating 4.5 and above have not been updated since 2018?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-1845c3cdc750",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the top 10 most reviewed apps."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-947f2fc87661",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down the rating for the App Learn C++."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-e03d3ec42ce6",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total Sentiment polarity score of the most expensive app?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-37c776545b6d",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total installs of apps with content rating of adults only 18+ and what are the translated reviews of it?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-1f1cd3072bef",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average review number for application with 5 rating?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-5a813f642e8f",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many apps have rating of 5?"
+        }
+      ]
+    }
+  }
+]

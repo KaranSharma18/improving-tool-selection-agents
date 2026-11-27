@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "6e317bcd6839-add4129eb256",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the ISBN of the books that cost 7.5 dollars."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-0f28539ce834",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which book has the most number of pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-c7e73326669b",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the title of the six books with the greatest potential value as collectibles."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-914f8ed1faf9",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Write down the author's name of the book most recently published."
+        }
+      ]
+    }
+  }
+]

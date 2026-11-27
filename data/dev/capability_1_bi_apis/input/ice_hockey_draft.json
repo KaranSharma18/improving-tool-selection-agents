@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "d0d7be63ebc2-fe7eab9789f6",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the Chilliwack Chiefs players who have scored 100 points or more in the NHL."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-98bc9ba69ab0",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the USA players, who has the lightest weight?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-f467c8ea44a0",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many right-shooted players have a height of 5'7''?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-34e8c8ad7320",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How tall is the player from Yale University who picked up 28 penalty minutes in the 2005-2006 season?"
+        }
+      ]
+    }
+  }
+]

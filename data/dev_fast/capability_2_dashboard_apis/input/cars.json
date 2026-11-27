@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "1f58b1e965af-d252a07d5773",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the engine displacement status of the $37443.85589 car."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-6777f96d645a",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars produced in year 1973, how many of the cars have horsepower less than 100?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-d922ab74fc4a",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars worth greater than 40000 were from the USA?"
+        }
+      ]
+    }
+  }
+]

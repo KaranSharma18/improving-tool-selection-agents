@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d80c9bf910f1-230546172545",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the ratio between the number of representatives in Alabama and the number of representatives in Illinois."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-0f502af6ab7a",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the area code of the city with the highest Hispanic population."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-dfc49185aed2",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the county that has the bad alias of Druid Hills."
+        }
+      ]
+    }
+  }
+]

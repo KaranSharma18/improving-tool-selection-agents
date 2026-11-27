@@ -1,0 +1,106 @@
+[
+  {
+    "uuid": "912d5f84749d-18c3ffe5c055",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "If a pair of genes is positively correlated, what is the possibility of it being composed of two genes both with over 10 chromosomes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-e3c07f8c9f10",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage of genes located in the cytoskeleton are of unknown class? And of these, how many are not conditional phenotypes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-7d387045c066",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the non-essential genes whose functions are transcription, how many of them are not located in the cytoplasm?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-9c1d8d32d377",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the genes with nucleic acid metabolism defects, how many of them can be found in the vacuole?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a25cda0b3bd1",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many pairs of positively correlated genes are both non-essential?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-789403f9f67c",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the pairs of genes both from the class ATPases, what is the average expression correlation score?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-8d5e9882492b",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-481b9ff3c062",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the functions of the pair of genes that have the lowest expression correlation score?a"
+        }
+      ]
+    }
+  }
+]

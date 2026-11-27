@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "ec134bf7bda5-d26ea832d896",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the recipes with sea bass, how many percent of recipes can serve 10 people and above?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-64fc93897f44",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Identify recipes with different maximum and minimum quantities."
+        }
+      ]
+    }
+  }
+]

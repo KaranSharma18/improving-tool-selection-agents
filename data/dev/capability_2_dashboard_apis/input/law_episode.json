@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "e71440999ce8-d0d154771902",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who is the stunt coordinator in episode 3?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-b10b5044f1d6",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who was the actor who was portraying \"Alex Brown\" and has been credited?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-7d17ca43ac9c",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average number of cast members that appeared in the credit from the 185th to the 193rd episode."
+        }
+      ]
+    }
+  }
+]

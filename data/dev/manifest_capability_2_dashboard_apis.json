@@ -1,0 +1,190 @@
+{
+  "capability": 2,
+  "source": "data/train/capability_2_dashboard_apis",
+  "n": 100,
+  "seed": 42,
+  "excluded_domains": [],
+  "domains": 40,
+  "uuids": {
+    "sales_in_weather": [
+      "4bbb5c2b3439-5db6ce7ce911",
+      "4bbb5c2b3439-6fcb4a18e00b",
+      "4bbb5c2b3439-28b1e3bc5bf6"
+    ],
+    "movie_platform": [
+      "31d9743578dc-52e07efd510d",
+      "31d9743578dc-9026a89ee09d",
+      "31d9743578dc-ef7d5a49b49e"
+    ],
+    "citeseer": [
+      "4ee813c5e32d-c8fb393c5a27",
+      "4ee813c5e32d-5aeb4edd7c2e"
+    ],
+    "world": [
+      "486ea46224d1-35198be8873d",
+      "486ea46224d1-4da72c010387",
+      "486ea46224d1-2060f8f3e9bd"
+    ],
+    "menu": [
+      "398991009da1-f2aa00ecb578",
+      "398991009da1-464cbd7544b7",
+      "398991009da1-8e2603e25d00"
+    ],
+    "world_development_indicators": [
+      "2ffd766bcf59-6b768856057c",
+      "2ffd766bcf59-1d8265f72ee2",
+      "2ffd766bcf59-bba47d0ee0da"
+    ],
+    "hockey": [
+      "308738b8195d-6429b9d5106c",
+      "308738b8195d-0c07ef2aff10",
+      "308738b8195d-78820413207f"
+    ],
+    "food_inspection": [
+      "3683085b75b9-cf26e7180ea8",
+      "3683085b75b9-ee68bb70f4e3",
+      "3683085b75b9-69b0c36e9d3c"
+    ],
+    "disney": [
+      "34a533dfd727-134e0daabb5f",
+      "34a533dfd727-236dd00a6970",
+      "34a533dfd727-ff385a0441d1"
+    ],
+    "ice_hockey_draft": [
+      "d0d7be63ebc2-8a464b756bdb",
+      "d0d7be63ebc2-f8885bb58e96",
+      "d0d7be63ebc2-40279471b2b7"
+    ],
+    "law_episode": [
+      "e71440999ce8-d0d154771902",
+      "e71440999ce8-b10b5044f1d6",
+      "e71440999ce8-7d17ca43ac9c"
+    ],
+    "shakespeare": [
+      "ac8f8d8803cd-c8ab106752ea",
+      "ac8f8d8803cd-9375fe4fc490",
+      "ac8f8d8803cd-af9ee6c7c4cc"
+    ],
+    "university": [
+      "adba6c0ec8a8-ef123072f6e8",
+      "adba6c0ec8a8-96e3bb6f96f5",
+      "adba6c0ec8a8-875bbf79500c"
+    ],
+    "trains": [
+      "3e2b8f7655a2-74cf3aa94f35",
+      "3e2b8f7655a2-dd6ae3a32c24",
+      "3e2b8f7655a2-e6fc31e78da4"
+    ],
+    "authors": [
+      "840942187214-d54e0ff61164",
+      "840942187214-56018c6fb6a2",
+      "840942187214-831dd0c67683"
+    ],
+    "image_and_language": [
+      "3608e5ae1d0e-5343284eaabd",
+      "3608e5ae1d0e-6cb98b33a251",
+      "3608e5ae1d0e-a203bb72b500"
+    ],
+    "music_tracker": [
+      "afabd538bbfe-f721b8894412",
+      "afabd538bbfe-9e45c932920f",
+      "afabd538bbfe-1e6393fbcdbe"
+    ],
+    "college_completion": [
+      "2b28654158b1-08d898b3bdfe",
+      "2b28654158b1-ce3bb5a67004",
+      "2b28654158b1-4e5f93e378f9"
+    ],
+    "airline": [
+      "1b288c5c6dc9-cd8aed27adb3",
+      "1b288c5c6dc9-d99fa6f5d0bc",
+      "1b288c5c6dc9-04517bc8fc33"
+    ],
+    "mondial_geo": [
+      "55b7e50368aa-1a87f9c275c6",
+      "55b7e50368aa-cad6b99578f5",
+      "55b7e50368aa-de00aaadd9aa"
+    ],
+    "address": [
+      "d80c9bf910f1-f01c5843f3cb",
+      "d80c9bf910f1-c8ad87edb23b",
+      "d80c9bf910f1-80646e11283a"
+    ],
+    "coinmarketcap": [
+      "06e387dae8db-8e508ddc5aba",
+      "06e387dae8db-6a51b1994273"
+    ],
+    "professional_basketball": [
+      "d14bbb0be92d-149b8cb228f1",
+      "d14bbb0be92d-d97f8211d155"
+    ],
+    "student_loan": [
+      "bc9218680ed5-f42e43f32491",
+      "bc9218680ed5-dd92c3e7fb25"
+    ],
+    "app_store": [
+      "08a8a30623c3-7398221ad923",
+      "08a8a30623c3-aead7afbe66e"
+    ],
+    "computer_student": [
+      "39a28b2592a2-978f677dbffa",
+      "39a28b2592a2-6dae07a1e553"
+    ],
+    "beer_factory": [
+      "a823e527d383-9fe7d7baeada",
+      "a823e527d383-f5ce9115422d"
+    ],
+    "european_football_1": [
+      "6d05804bb8d7-32e00daf7f64",
+      "6d05804bb8d7-3d438bbf76ba"
+    ],
+    "olympics": [
+      "5caddc4c49de-8515515b83a4",
+      "5caddc4c49de-b2a6d81ed6ba"
+    ],
+    "cookbook": [
+      "ec134bf7bda5-d26ea832d896",
+      "ec134bf7bda5-64fc93897f44"
+    ],
+    "cars": [
+      "1f58b1e965af-e706da258659",
+      "1f58b1e965af-457413409473"
+    ],
+    "codebase_comments": [
+      "1960f609e439-c0bf16f1b735",
+      "1960f609e439-317e25d485c2"
+    ],
+    "bike_share_1": [
+      "10050cfaf017-4bce64ec42df",
+      "10050cfaf017-ed0473e041fb"
+    ],
+    "genes": [
+      "912d5f84749d-8d5e9882492b",
+      "912d5f84749d-6728ae814d43"
+    ],
+    "books": [
+      "6e317bcd6839-116b61357a04",
+      "6e317bcd6839-a005afdc451b"
+    ],
+    "soccer_2016": [
+      "fe971e7f850a-d7ace0223736",
+      "fe971e7f850a-d4710d645265"
+    ],
+    "book_publishing_company": [
+      "5661cd917583-0627a761f392",
+      "5661cd917583-71badc272c16"
+    ],
+    "talkingdata": [
+      "35a1befb81d1-165e3d1480b3",
+      "35a1befb81d1-9ea27511fa5c"
+    ],
+    "mental_health_survey": [
+      "bda6fb7cb839-1c96d861fedc",
+      "bda6fb7cb839-3b64404b3e74"
+    ],
+    "restaurant": [
+      "ee275d64dafc-a450caf941c9",
+      "ee275d64dafc-47830e5957e0"
+    ]
+  }
+}

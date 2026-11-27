@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "5caddc4c49de-b444be751ada",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the NOC code and region name of the heaviest competitor."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-b1d9d64ab07c",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the NOC code of the region where the tallest male Olympic competitor is from?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-256e57879889",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many athletes from region 151 have won a medal?"
+        }
+      ]
+    }
+  }
+]

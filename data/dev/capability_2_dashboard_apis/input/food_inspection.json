@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "3683085b75b9-cf26e7180ea8",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many establishments have an inspection score of no more than 50?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-ee68bb70f4e3",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the owners from Cameron Park, what is the business name of the business with a score of 100?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-69b0c36e9d3c",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which establishment has the highest number of inspections done? Give the name of the establishment and calculate for its average score per inspection."
+        }
+      ]
+    }
+  }
+]

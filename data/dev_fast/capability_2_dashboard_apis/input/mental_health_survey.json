@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "bda6fb7cb839-cebd4caa6260",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many questions were asked in the questionary for the mental health survey?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-6aff0aaf9edc",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users participated in the Survey No.2016?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-b4a2d8f055dd",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users answered \"No\" to question 19?"
+        }
+      ]
+    }
+  }
+]

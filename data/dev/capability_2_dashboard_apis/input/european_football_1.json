@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "6d05804bb8d7-32e00daf7f64",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In how many matches in the Seria A division did both teams have equal goals?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-3d438bbf76ba",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "When did the first match that score more than 10 goals happen?"
+        }
+      ]
+    }
+  }
+]

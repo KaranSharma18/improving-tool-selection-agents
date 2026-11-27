@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "bda6fb7cb839-1c96d861fedc",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users participated in the mental health survey for 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bda6fb7cb839-3b64404b3e74",
+    "domain": "mental_health_survey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users answered the question \"Overall, how much importance does your employer place on physical health?\"?"
+        }
+      ]
+    }
+  }
+]

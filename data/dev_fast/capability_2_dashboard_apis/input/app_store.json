@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "08a8a30623c3-358afb472312",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the top 5 shopping apps with the most reviews."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-7398221ad923",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average price for a dating application?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-09d0054b211d",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which of the app is the best selling app and what is the sentiments polarity of it?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-47ad9945c4bf",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which education App has the worst rating and state the translated review if available."
+        }
+      ]
+    }
+  }
+]

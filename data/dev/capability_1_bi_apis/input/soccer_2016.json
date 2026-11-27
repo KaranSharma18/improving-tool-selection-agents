@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "fe971e7f850a-d41391ba715f",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country does Ranchi city belong to?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-78015f860dd1",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players have the bowling skill greater than 2?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-1293168ddf97",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many venues are located at Centurion, South Africa?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-7f1628bf938f",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "When and for what role did the youngest player appear in his first match?"
+        }
+      ]
+    }
+  }
+]

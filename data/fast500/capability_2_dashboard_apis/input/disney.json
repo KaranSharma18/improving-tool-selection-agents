@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "34a533dfd727-9507071c2070",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the movies released from 1991 to 2000, calculate the percentage of comedy movies. Provide any five movie titles and directors."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-7549a331a524",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Find the estimated inflation rate that was used to adjust the 1995 box office revenue for Disney's films."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-57119ff6520a",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the percentage of directors whose films grossed over $100 million."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-dce2fadec6c4",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the movie titles and the estimated inflation rate of the highest total grossed movie."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-431e671e8fc9",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restricted horror movies were released between 1/1/1990 to 12/31/2015?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-427e20a43c8f",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Determine the average gross for Disney's PG-13-rated action movies."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-eaedc68f2e0e",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Determine Disney's total box office gross between 2010 and 2016."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-236dd00a6970",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the PG-13 romantic comedy movie titles and their release dates."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-ae06dff74c6c",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What proportion of the total gross of all movies is from movies with songs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-b3bc9335cedc",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which movie's song title has the highest total gross?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-cadc605370a3",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which segment did the Walt Disney Company earned a bigger revenue in 1998, Studio Entertainment or Disney Media Networks?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-f8923fcafcc8",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which song is associated with the most popular Disney movie in 1970s?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-ae573d00fa62",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many movies were released between 1937 and 1950?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-8ee83d291f88",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name actors who voiced more than five Disney characters."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-158c433694be",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How much is the total gross of the movie with a song titled \"Little Wonders\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-9c0aaa8c0d55",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who is the hero character of the Disney movie directed by Will Finn?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-ff85a81c4ee6",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the difference in the current gross of Cars and its sequel, Cars 2? Which movie is more popular?"
+        }
+      ]
+    }
+  }
+]

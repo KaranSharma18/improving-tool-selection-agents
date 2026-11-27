@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "55b7e50368aa-72cc32758756",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many mountains are there in the country with the most land area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-6439625f62ba",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the mountains in the country with the lowest inflation rate."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-76ec1018d042",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has the most languages spoken?"
+        }
+      ]
+    }
+  }
+]

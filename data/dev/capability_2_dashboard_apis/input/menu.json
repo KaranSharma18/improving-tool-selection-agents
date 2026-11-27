@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "398991009da1-f2aa00ecb578",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the name of menu with the longest full height."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-464cbd7544b7",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On 1887-07-21, what was the event that lead to the creation of menu id 21380?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-8e2603e25d00",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the full height and width for menu called \"El Fuerte Del Palmar\"."
+        }
+      ]
+    }
+  }
+]

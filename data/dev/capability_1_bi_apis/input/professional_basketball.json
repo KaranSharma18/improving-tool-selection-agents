@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d14bbb0be92d-31879b9db04e",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In what year did the only team to beat the Houston in the final round of postseason series games earn its lowest ranking?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-0bd399ee7bff",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the players who have won the award of Rookie of the year, what is the height of the tallest player?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-fbf321c4b5eb",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the top five players with the most steals in the year 1997. Please give their full name."
+        }
+      ]
+    }
+  }
+]

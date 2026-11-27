@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "840942187214-bfccc7d61dad",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage of papers were preprinted after the year 2000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-d01f4d644419",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the title, year and keyword of the paper which were written by the author ID of 661002 with the affiliation of \"Scientific Computing and Imaging Institute, University of Utah, UT 84112, USA\" organization."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-ccae625e21d2",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the titles of any two papers that Jundu has written."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-c403becb6b9b",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many authors have written paper \"145 GROWTH HORMONE RECEPTORS AND THE ONSET OF HYPERINSULINEMIA IN THE OBESE ZUCKER RAT: \"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-4835e2be4997",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the proportion of the papers that have the keyword \"cancer\"? Please provide a list of authors and their affiliations."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-d4936adcdd93",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Write down the conference full name of \"ICWE\" and it's homepage address."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-0280aa0dd581",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total number and conference's homepage of papers held in a conference with an ID of 187 during 1990 to 2000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-a6f6ca6959c8",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many authors does the paper \"Equation Solving in Geometrical Theories\" have?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-cca63d2181b6",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the differences of the paper number with the journal name of IWC in 2000 and 2010."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-2de63e03a1a7",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please provide the titles of any two papers that are either preprinted or unpublished along with the full name of the journal to which those papers belong."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-90dccffb1b93",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many papers were presented at 'ECSQARU' in 2003?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-f66d7c7baab0",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the title of the latest publication published by it's author 'Zuliang Du'."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-a3493ead5567",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many papers are published in year 2000 under the conference \"SSPR\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-a9e5d16b580a",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many papers were published in the journal \"Concepts in Magnetic Resonance Part A\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-ecab4d407836",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many authors is affiliated to the organization \"Otterbein University\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-1d736b2af2bc",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the title of the paper with the most authors?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-5bae67a3f28b",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the papers published in the journal \"Molecular Brain\", how many of them were published in the year 2011?"
+        }
+      ]
+    }
+  }
+]

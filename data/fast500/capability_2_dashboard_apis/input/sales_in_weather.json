@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "4bbb5c2b3439-a8b895c70f5b",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many stores belong to the station with the highest recorded heat of all time?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-f681a6d9a737",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On February 8, 2014, what is the minimum temperature in the station where store 29 belongs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-740e6328c491",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many items were sold by store 9 during a snowy day?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-0da9a74ab0ba",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Tell the resultant wind speed of station no.9 on 2014/1/15."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-17a449cdf224",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many stores belong to the most windy station?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-c742ad930514",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out stations number and items sold by store 17."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-7d15c06d2e4b",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which weather station does store no.20 belong to?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-85d0f95e6339",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the maximum average speed?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-4dc302b80919",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the max temperature of the weather station which has the no.21 store on 2012/11/9."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-810b6ec11486",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage was the total unit sales of store no.10 to the total sales of its weather station on 2014/10/31?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-6bd8afe84fbe",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which weather station has the highest number of stores?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-c0c0100df74e",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What was the total unit sold for item 10 when the average temperature was below the median temperature?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-4ff09065c02f",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the id of the weather station with most stores."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-6f3b2cd3779b",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many units of item no.5 were sold in store no.3 in total on days with a total precipitation of over 0.05?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-0f2e1986e227",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many units are being sold for item 1 when the average temperature is 83?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-78dfa0511817",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many units of item no.5 were sold in store no.3 on the day in 2012 when the max temperature was the highest?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-0efa5241b73d",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the number of stores which opened on the weather station that recorded the fastest average wind speed."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "2b28654158b1-ce3bb5a67004",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many 2-year private nonprofit schools in \"CT\" whose graduation rate falls below the average for the state?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-15f3ae033e5f",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the school with the highest number of first-time, full-time, degree-seeking female students in the cohort being tracked, minus any exclusions who were seeking another type of degree or certificate at a 4-year institution?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-d83c2bd819dd",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the state with the highest number of schools, how many institutions have a percentage of no less than 90 of undergraduates who attend full-time? List all of the institutions' names."
+        }
+      ]
+    }
+  }
+]

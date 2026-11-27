@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "840942187214-a81a05336e37",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Enumerate the paper and author ID of authors with affiliation with Cairo Microsoft Innovation Lab."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-bc5ea9bb76c7",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many more papers in total were published in the journal \"Cases Journal\" than in the journal \"Molecular Brain\" in percentage?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-637346c3cc3e",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the titles of the papers published in the journal \"Concepts in Magnetic Resonance Part A\" in 2008."
+        }
+      ]
+    }
+  }
+]

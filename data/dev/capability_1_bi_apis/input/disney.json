@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "34a533dfd727-af5556147a53",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many PG adventure movies did Ron Clements direct?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-21513bce4a10",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the genre of the movie whose villain is Commander Rourke?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-fdd9457bce2a",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which character is the villain of the most popular movie?"
+        }
+      ]
+    }
+  }
+]

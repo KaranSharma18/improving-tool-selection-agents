@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "5661cd917583-3180e622c0e8",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which employee has the lowest job level. State the first name, last name and when he /she was hired."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-ba7d29f6f046",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the price of the book that sells the best?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-328bfd5debb1",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the title, price and publication date for all sales with 'ON invoice' payment terms."
+        }
+      ]
+    }
+  }
+]

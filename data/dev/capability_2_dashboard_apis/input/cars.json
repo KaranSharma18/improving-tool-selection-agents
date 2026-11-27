@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "1f58b1e965af-e706da258659",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the maximum sweep volume of a car that costs less than $30000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-457413409473",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars with 8 cylinders, what is the name of the one that's the most expensive?"
+        }
+      ]
+    }
+  }
+]

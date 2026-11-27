@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "d14bbb0be92d-149b8cb228f1",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What's the name of the player in 1996 who had the most steals that didn't play in the playoffs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-d97f8211d155",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the player in 2011 who started every game he played, which team had the player who had the most steals?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "ee275d64dafc-8cf661f498b1",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Find the percentage of restaurant in Napa Valley."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-9f52869dbfa3",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of restaurants that serve American food in Dublin city?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-d2bcf3a6faee",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restaurants can you find in Concord?"
+        }
+      ]
+    }
+  }
+]

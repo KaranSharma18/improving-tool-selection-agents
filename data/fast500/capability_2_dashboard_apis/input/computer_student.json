@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "39a28b2592a2-2e716b30f8d2",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many non-faculty members are not undergoing the phase of qualifications?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-7c11864f21d6",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the sum of year 1 and year 2 students?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-978f677dbffa",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which professor taught the least amount of courses?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-a7e4ebf23141",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which course has more teachers, course no.16 or course no.18?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-95a510007c00",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many students that are undergoing the pre-phase of qualification have advisors?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-2b67845fc5d8",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many courses were taught by a professor who is currently the member of faculty?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-6dae07a1e553",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the position in the faculty of the professor who teaches the highest number of courses?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-2ef5196be185",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many people teaches course no.11?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-678f15ed350b",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who are the professors who gave advice to students in the 12th years of program?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-59f0773ef7cc",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of the professors that teaches more than 3 courses."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-b51ebbe5d3d2",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the ratio of professors and students?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-2b1c2b9fdac5",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many advisors are in charge of advising all the students in 1st year?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-c9f0b1139a73",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the advisor IDs for students with eighth year of program and position status in faculty of those professors."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-7b9513507b55",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down all the person IDs who taught course ID of 18."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-456305a8578a",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which courses were taught by a professor who is not a faculty member?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-56378ccd9ca1",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of courses taught by a professor?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-6b01e35c9b9a",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many students are under advisor 415?"
+        }
+      ]
+    }
+  }
+]

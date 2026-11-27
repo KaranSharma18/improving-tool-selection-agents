@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "fe971e7f850a-ec97b0a11820",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches have 7 points of winning margin?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-2636dafaaa44",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many games were not won by runs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-acbbff256ba9",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Tally the player IDs of \"Man of the Series\" awardees for the seasons from 2011 to 2015."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "55b7e50368aa-1a87f9c275c6",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How big is Africa, and how many nations make up the continent?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-cad6b99578f5",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which province is city Glenrothes located? What is the capital of the province?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-de00aaadd9aa",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average percentage of agriculture of GDP in countries on the African Continent?"
+        }
+      ]
+    }
+  }
+]

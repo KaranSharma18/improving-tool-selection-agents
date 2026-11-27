@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "fe971e7f850a-d7ace0223736",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the cities located in U.A.E."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-d4710d645265",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the player id of the player who was at the non-striker end for the most number of balls in the match 501219."
+        }
+      ]
+    }
+  }
+]

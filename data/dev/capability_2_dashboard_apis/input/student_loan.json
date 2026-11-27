@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "bc9218680ed5-f42e43f32491",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many unemployed students are there that have been absent for 6 months?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-dd92c3e7fb25",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out female students that enrolled in occ school and ulca?"
+        }
+      ]
+    }
+  }
+]

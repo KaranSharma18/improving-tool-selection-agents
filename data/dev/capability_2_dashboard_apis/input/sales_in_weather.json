@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "4bbb5c2b3439-5db6ce7ce911",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In weather station 17, which store sold the highest quantity of item 45 in October 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-6fcb4a18e00b",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which station sold the highest quantity of item number 5 overall?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4bbb5c2b3439-28b1e3bc5bf6",
+    "domain": "sales_in_weather",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the weather station which recorded the highest temperature above the 30-year normal, how many stores does it have?"
+        }
+      ]
+    }
+  }
+]

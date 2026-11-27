@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "6d05804bb8d7-19ab87ebafba",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which division was the match between Hibernian, the away team, and Hearts, the home team, played? To which country does this division belong?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-30362253d76e",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many teams playing in divisions in Greece have ever scored 4 or more goals?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-452b7861682a",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage whereby the away team scored 2 goals during the 2017 seasons?"
+        }
+      ]
+    }
+  }
+]

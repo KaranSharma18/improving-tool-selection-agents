@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "2b28654158b1-7b1b06c6e89a",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total male graduates in 2012 in the state whereby the institute with the highest average amount of student aid going to undergraduate recipients is located?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-9b12b143d970",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the public institutes in the state of Alabama, how many of them have over 30 students who graduated within 100 percent of normal/expected time in 2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-016a7adb2965",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the state which has the 113 2-year public schools, tell the number of graduated Asian students who seeks another type of degree or certificate at a 2-year institution in 2013."
+        }
+      ]
+    }
+  }
+]

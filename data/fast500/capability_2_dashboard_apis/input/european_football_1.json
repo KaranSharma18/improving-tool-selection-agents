@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "6d05804bb8d7-44d00f547ce6",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the most consecutive games tied by Ebbsfleet as an away team in the 2008 season?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-b8cb16b7a958",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please provide the names of any three away teams that competed in the Italian divisions."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-76d1b6052d86",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What was the difference in home team and away team win percentages across all divisions in 2010?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-1bb41a1a44fa",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the home team in division P1 with the highest final time goal in all seasons?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-22da4bda6d97",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many times did Valencia's home team win in the LaLiga division?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-cbde4224ec41",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the division in which Club Brugge and Genk competed on September 13, 2009?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-46754d3a147e",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "From the Spanish LaLiga division in the 2017 season, which team won the most times as a local team and by what percentage?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-27bf0b5442c1",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who is the winner of the game happened on 2009/10/10, between \"East Fife\" and \"Dumbarton\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-8ff0cf38a831",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For all the games ended up with 1-1, what percentage of them are from Liga NOS division?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-c33ae19cacfe",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches were held during the 2021 season's Premier League?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-831dbc0972d9",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage of matches played on 2005/07/30 belong to the F1 division?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-6fa941b37a5b",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What was the final score for the game Bursaspor vs Denizlispor on 2009/4/26?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-f2dd3dd1eb8c",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches were played in the Scottish Premiership division from 2006 to 2008?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-6dc5733d9d94",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage of games won, games lost and games drawn does Cittadella have as a home team in total?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-32e00daf7f64",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In how many matches in the Seria A division did both teams have equal goals?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-d0e2ec9d6beb",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the number of games that ended up with 5-0 in Greece."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-1368796b2028",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which division had the most draft matches in the 2008 season?"
+        }
+      ]
+    }
+  }
+]

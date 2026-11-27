@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "a823e527d383-9fe7d7baeada",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many transactions have been made to purchase a root beer brand from California?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-f5ce9115422d",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the root beer purchased in 2014, what percentage were sold in cans?"
+        }
+      ]
+    }
+  }
+]

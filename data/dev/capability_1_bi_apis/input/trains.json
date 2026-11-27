@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "3e2b8f7655a2-9b9c24b359f2",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the load shapes of all the short ellipse cars?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-3d86d3cbf67f",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of all the cars with double sides on trains that run in the west direction."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-15ce047f309f",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars on train no.1 have the roof open?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-4c991a959c9a",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of all the cars on train no.1 that have 2 wheels."
+        }
+      ]
+    }
+  }
+]

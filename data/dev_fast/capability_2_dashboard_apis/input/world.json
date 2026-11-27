@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "486ea46224d1-39f533c5f128",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has the smallest surface area and the most crowded city?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-2d2ab8af8bed",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has the smallest surface area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-4d4daa233f16",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who is the head of state of the country where the city of Pyongyang is under?"
+        }
+      ]
+    }
+  }
+]

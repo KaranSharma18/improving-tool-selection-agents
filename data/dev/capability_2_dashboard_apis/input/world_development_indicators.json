@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "2ffd766bcf59-6b768856057c",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has had the highest proportion of CO2 emissions from transport?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2ffd766bcf59-1d8265f72ee2",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the countries in the group of Heavily Indebted Poor Countries, how many of them are under the lending category of the International Development Associations?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2ffd766bcf59-bba47d0ee0da",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which countries have a fertility rate between 4 and 5 in 1979? List their names."
+        }
+      ]
+    }
+  }
+]

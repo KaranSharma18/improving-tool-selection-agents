@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "39a28b2592a2-978f677dbffa",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which professor taught the least amount of courses?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-6dae07a1e553",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the position in the faculty of the professor who teaches the highest number of courses?"
+        }
+      ]
+    }
+  }
+]

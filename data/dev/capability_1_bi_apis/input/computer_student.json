@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "39a28b2592a2-a8fda3b0cf2e",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many students are under advisor 415?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-a223bf6c44c0",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of all the faculty employees who teaches a basic or medium undergraduate course."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-b174a579b40a",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who are the professors who gave advice to students in the 12th years of program?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "2b28654158b1-08d898b3bdfe",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average SAT value for incoming students in all of the schools located in the state with the lowest state appropriations to higher education in fiscal year 2011 per resident?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-ce3bb5a67004",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many 2-year private nonprofit schools in \"CT\" whose graduation rate falls below the average for the state?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-4e5f93e378f9",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the web site address for the school in \"PA\" state with the highest latitude."
+        }
+      ]
+    }
+  }
+]

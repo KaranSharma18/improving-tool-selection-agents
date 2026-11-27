@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d14bbb0be92d-5626f3b99819",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many first round draft player in 1996 NBA draft became an All-Star?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-0f09499cb717",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the top five players with the most steals in the year 1997. Please give their full name."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-cf9fa4cfe79f",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "From 1950 to 1970, what is the maximum point of players whose teams were ranked 1?"
+        }
+      ]
+    }
+  }
+]

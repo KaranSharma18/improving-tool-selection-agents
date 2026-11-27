@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "6e317bcd6839-116b61357a04",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average price for the order line?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-a005afdc451b",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which city does the address id 547 belong to?"
+        }
+      ]
+    }
+  }
+]

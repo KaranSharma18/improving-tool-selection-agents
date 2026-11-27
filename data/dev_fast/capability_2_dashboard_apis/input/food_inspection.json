@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "3683085b75b9-fbd926908b14",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many eateries got highest inspection in 2013?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-a61589008103",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many owners have 5 or more establishments?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-a98ec617d3c0",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide eateries' IDs, names and addresses which were inspected on 30th July, 2016."
+        }
+      ]
+    }
+  }
+]

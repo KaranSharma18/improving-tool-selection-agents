@@ -1,0 +1,171 @@
+[
+  {
+    "uuid": "2b28654158b1-513bbd544bff",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the basic of the institution in 2012 with race of all male students."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-37b8831a6b2a",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all the public institutes from the state with the least number of graduate cohort in 2013."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-4e5f93e378f9",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the web site address for the school in \"PA\" state with the highest latitude."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-0d1bd680a43e",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many institutes are private and not-for profit?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-18f7ee11535d",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the state which has the 113 2-year public schools, tell the number of graduated Asian students who seeks another type of degree or certificate at a 2-year institution in 2013."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-a9a33fd064d4",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the website address of the institution with the highest number of White degree-seeking students at 2-year institutions in 2008?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-08d898b3bdfe",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average SAT value for incoming students in all of the schools located in the state with the lowest state appropriations to higher education in fiscal year 2011 per resident?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-38eedf7e7ca3",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the state with the highest state appropriations to higher education in fiscal year 2011 per resident, which institution has the lowest number of undergraduates in 2010?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-f57db9b16e42",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total male graduates in 2012 in the state whereby the institute with the highest average amount of student aid going to undergraduate recipients is located?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-f78b41b5decd",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the school with the highest difference in the average completion rate for the national in which it belongs? Indicate the state appropriations to higher education in fiscal year 2011 per resident to which the school belongs."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-f2ba069ea396",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In female students in year 2012, how many of them from a state with number of schools ranges from 10 to 20?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-c1bad29d4d88",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the states that start with letter A and attained a national sector average of 16.5, give the number of degree-seeking students in the cohort of those students in 2012 ."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2b28654158b1-b25926b33319",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the average median SAT value for institutes in the state with the most male graduate cohort in 2013."
+        }
+      ]
+    }
+  }
+]

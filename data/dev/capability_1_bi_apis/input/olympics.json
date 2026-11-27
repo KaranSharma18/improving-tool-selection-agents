@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "5caddc4c49de-6d4c7a42e06e",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average age of the persons who participated in the 1992 Summer Games."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-82d8071f656f",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many athletes competed in the 1992 Summer Olympics?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-66f13c8d4e0f",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the NOC code of the region where the tallest male Olympic competitor is from?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-a6e86152e1a1",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the name of the competitor id 90991."
+        }
+      ]
+    }
+  }
+]

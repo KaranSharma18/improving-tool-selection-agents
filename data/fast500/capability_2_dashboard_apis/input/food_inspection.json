@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "3683085b75b9-ee68bb70f4e3",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the owners from Cameron Park, what is the business name of the business with a score of 100?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-69b0c36e9d3c",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which establishment has the highest number of inspections done? Give the name of the establishment and calculate for its average score per inspection."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-08627c177d64",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the business whose business certificate number is 304977, how many violations did it have on 2013/10/7?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-48f8a7c2897f",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names and business certificates of the eateries which got inspection score under 50."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-a77880d117bf",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Tell the Id number of the business with the most number of violations."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-3c21db5e2cde",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In 2013, what are the names of the establishments with contaminated or adulterated food?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-9520d0461707",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many eateries applied in 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-dad9655f36ea",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many eateries are located in Hayward?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-874fca5ceb1e",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the establishment with the lowest inspection score of all time?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-24f55557158e",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the name of the business which had the most number of inspections because of complaint."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-490882b538e0",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many foodborne illness investigations were done in 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-f4bb0746de51",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many of the businesses are located at 1825 POST St #223, San Francisco?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-955d139ffe96",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the business which got the most number of violations, how many inspections did it have?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-93f957bb3ca6",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average score of the establishments owned by the owner with the highest number of establishments?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-533c50fc7386",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restaurants' owners are in California?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-095268a7d470",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the owner's name of the of the business that violates 103156 on June 12, 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-2f6f0a2f5f96",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the establishments with a postal code of 94102, how many establishments have a score of 90 or more in 2015?"
+        }
+      ]
+    }
+  }
+]

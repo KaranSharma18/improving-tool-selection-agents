@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "5661cd917583-0627a761f392",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all titles with sales of quantity more than 20 and store located in the CA state."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-71badc272c16",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the store with the highest quantity in sales? What is the least quantity title from the store's sale?"
+        }
+      ]
+    }
+  }
+]

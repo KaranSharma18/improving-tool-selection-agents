@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "d80c9bf910f1-10e2cddc10eb",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List 10 cities with a median age over 40. Include their zip codes and area codes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-a11dc2d4ba99",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the area code of the city with the largest land area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-cc48d9a2e48a",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the alias for the county at coordinate (18.090875, -66.867756)."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-192b4435980b",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which city has the most bad aliases?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-03174b8a397f",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average of the white population in the cities with area code 920?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-a6dee0070353",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the code of the area with the largest Asian population?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-e96ce1d68371",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the listed cities, provide the area code of the city with the largest water area."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-cfbd74f27067",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the bad alias of the postal point located in Camuy."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-52e4e6bf73a0",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the percentage of households in residential areas of countries over 10000."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-80f5bccec087",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the country name of the city Las Marias."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-ca95a39aae92",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give at least five alias of cities with a postal point of post office."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-566762e8b2e7",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average of 2020's population in each zip code."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-3a39015de7bc",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cities with an area code 939, which city has the highest Asian population?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-ca9c3323797e",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the area code 787, list the country of the cities with a postal point type of unique postal office."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-9982871e7ef9",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name both the alias and the bad alias of zip code 38015."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-74f4dcdbacad",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the postal points in California, calculate the percentage of them in post office types."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-7b762aa45282",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the alias of the city with the highest population in year 2020."
+        }
+      ]
+    }
+  }
+]

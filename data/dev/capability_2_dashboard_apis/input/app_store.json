@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "08a8a30623c3-7398221ad923",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average price for a dating application?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "08a8a30623c3-aead7afbe66e",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which apps have multiple genres and what is the total sentiment subjectivity of these apps?"
+        }
+      ]
+    }
+  }
+]

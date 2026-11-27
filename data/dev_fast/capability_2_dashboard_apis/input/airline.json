@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "1b288c5c6dc9-59c47fe2e311",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the flights of the air carrier described as American Airlines, what is the percentage of the flights with earlier departure?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-2a387d1d52ee",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which airline does the aircraft with the fastest flight belong to?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-de4fa652ae9c",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the IATA code of the Anita Bay Airport in Anita Bay, Alaska?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "2ffd766bcf59-565c0ef6298d",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the table name of country with description of \"Covers mainland Tanzania only\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2ffd766bcf59-2da38d163f98",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which countries have a fertility rate between 4 and 5 in 1979? List their names."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2ffd766bcf59-6c2f3454439a",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the indicator names belonging to Education: Inputs topic in 2000."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "2ffd766bcf59-77bc766183f5",
+    "domain": "world_development_indicators",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out the table name of countries using series code as SP.DYN.TO65.MA.ZS"
+        }
+      ]
+    }
+  }
+]

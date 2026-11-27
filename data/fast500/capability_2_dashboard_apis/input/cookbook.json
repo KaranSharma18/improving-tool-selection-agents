@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "ec134bf7bda5-3d1978878783",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which recipe has the highest number of ingredients? Calculate the said recipe's total time of cooking."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-7136c2dc13c1",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cups of 1% lowfat milk should be added to no.1436 recipe?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-5c156cd2cc5b",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the title and total time of the recipe which can be made with only lima beans."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-79051aa01f6b",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many servings does the recipe with the highest unsaturated fat have?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-e457b7fe2e7e",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many ingredients are there in the recipe that is best in helping your body's natural defence against illness and infection?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-eeb46f38cd30",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the names of the ingredients that need to be cook in beef broth?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-37692adc980c",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Describe the ingredients in the recipe with the highest vitamin that helps vision in dim light."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-dbbd2c20fc8f",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the ingredients which measure in slices."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-c89379e208b8",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average calorie count for all recipes using coarsely ground black pepper?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-67c820bd498c",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the name of the most widely used ingredient."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-d26ea832d896",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the recipes with sea bass, how many percent of recipes can serve 10 people and above?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-7b96d79bf163",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which ingredient appeared the least in recipes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-f379c7c3edd7",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the title of the recipe that is most likely to gain weight?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-3312759d7600",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the recipes with alcohol content over 10, which recipe takes the longest to prepare?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-cc6b526e38ac",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many ingredients are there in Apricot Yogurt Parfaits?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-1d5e74a5b3f7",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which ingredient appeared the most in recipes? Calculate its amount of appearance in percentage."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-5de943ab66fd",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the percentage of recipes with no cholesterol included and have a cooking time less than 20 minutes among all recipes."
+        }
+      ]
+    }
+  }
+]

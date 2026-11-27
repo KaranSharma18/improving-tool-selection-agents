@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "3e2b8f7655a2-74cf3aa94f35",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars on train no.1 have the roof open?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-dd6ae3a32c24",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars are there on train no.1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3e2b8f7655a2-e6fc31e78da4",
+    "domain": "trains",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many trains with fully loaded head cars are running east?"
+        }
+      ]
+    }
+  }
+]

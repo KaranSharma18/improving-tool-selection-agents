@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "55b7e50368aa-4af6f95dbfdb",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the infant mortality of country with the least Amerindian."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-e93c2f8b068e",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which religion has the majority of the people in Japan?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-bccee3d208a0",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which country is the city of Grozny? Give the full name of the country."
+        }
+      ]
+    }
+  }
+]

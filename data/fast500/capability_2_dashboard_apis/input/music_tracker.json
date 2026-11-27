@@ -1,0 +1,184 @@
+[
+  {
+    "uuid": "afabd538bbfe-89a4f595ba12",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the name of the artist who released his or her Single-Table in 2012 with the highest number of downloads. Name the Single-Table title as well."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-9e45c932920f",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many christmas albums were released in 2004?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-4d78c46419f8",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the title of the top three releases with the highest number of downloads."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-10e7b99a411f",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "An American rapper '2Pac' released his first solo album in 1991, how many years have passed until his next album was released?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-1d2a82c63919",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the tag and the artist of the most downloaded single?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-1e6393fbcdbe",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many releases are tagged \"1980s\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-cab83d89cc1f",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the releases that have been downloaded for more than 20000 times."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-8b9a7550eb4e",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the average download times for the a release tagged \"1980s\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-8dfde3648dcd",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the tag of the album with the highest amount of downloads?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-1413f87d8061",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the group name has the most downloaded that have released jazz genres from 1982 or later."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-104e3ba89580",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the top 5 tags with the highest amount of downloads?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-d3ca9eb316fe",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Find the average number of downloads for Single-Tables released by '2Pac' between 2001 and 2013."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-0d1d84d479d4",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the name of artists who released at least two bootlegs in 2016."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-2ba117cdb413",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "From 1979 to 1982, what was the percentage of united.states albums out of total albums were released?"
+        }
+      ]
+    }
+  }
+]

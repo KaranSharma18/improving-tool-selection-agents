@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "10050cfaf017-4bce64ec42df",
+    "domain": "bike_share_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of the trip were done by a subscriber?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "10050cfaf017-ed0473e041fb",
+    "domain": "bike_share_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many docks were left at the end station for trip ID4069?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "398991009da1-dd36f0e59256",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many dishes appeared on a menu more than once?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-391c586a090a",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many dishes do not have correct data for the year in which it appeared first?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-258e0569ff6e",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down the image IDs for menu located at Manhattan Hotel."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-8765e286d246",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many menus were created for lunch?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-7585eb1da1e1",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the dishes that appeared at the left upper corner of the CHAS.BRADLEY'S OYSTER & DINING ROOM\"s sponsored menu."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-fb8161ba6f03",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the page count for menu with page ID of 130?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-2b709ba667f4",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of dishes per menu page of menu ID12882?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-73f1e8562783",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the highest price of dishes with menu item ID 1 to 5?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-725f2fda777e",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the occasion for menu with ID 12463?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-99753a5a045e",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all the dishes that were once free, what is the name of the dish that had appeared on most menus?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-8e2603e25d00",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the full height and width for menu called \"El Fuerte Del Palmar\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-a084fb06b9c4",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many percent of Bluefish dishes are located at the center of the menu page?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-a798169f78eb",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many menus were used in Dutcher House?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-59657850e4c1",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many dishes are included in the menu page ID 144?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-f2aa00ecb578",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the name of menu with the longest full height."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-772308c5ff9a",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the dishes included on page number 30 with the least in full height."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-fdd4aaad7e37",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many menus with the name \"Waldorf Astoria\" have 4 pages?"
+        }
+      ]
+    }
+  }
+]

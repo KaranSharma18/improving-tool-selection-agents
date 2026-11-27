@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "34a533dfd727-134e0daabb5f",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which director had the most popular film from 1937 to 1990?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-236dd00a6970",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the PG-13 romantic comedy movie titles and their release dates."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-ff385a0441d1",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "From 2000 to 2010, in which year did the studio entertainment segment make the most revenue?"
+        }
+      ]
+    }
+  }
+]

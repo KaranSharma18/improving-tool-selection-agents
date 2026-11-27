@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "398991009da1-80e7c0d27e01",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down the page numbers for menu with dishes on the right upper corner."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-bdef01040672",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many dishes are included in the menu page ID 144?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-6724e3910981",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many menus with the name \"Waldorf Astoria\" have 4 pages?"
+        }
+      ]
+    }
+  }
+]

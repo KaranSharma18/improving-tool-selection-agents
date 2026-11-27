@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "fe971e7f850a-33811ff51c39",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down all of the winning teams' IDs that played in St George's Park."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-671262d92a78",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the player's ID of the top five players, by descending order, in terms of bowling skill."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-d8f6d0a37457",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the id of the team with the highest number of matches won?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-97a11e4390b5",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the average extra runs given in the second innings of every match?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-4cffda591d15",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the players, how many were out by hit wicket?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-46f0e3cccfa2",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players were born in the 90s?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-29d2f156bc6a",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "From which country does the most umpires are from? How many of them are from the mentioned country?\n"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-95563cd65386",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches did Team 10 play in 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-815c1978f58b",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total number of runs scored by the batsmen during the 2nd inning of the match ID 335988?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-52377108ce41",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many times did the matches were held in MA Chidambaram Stadium from 5/9/2009 to 8/8/2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-e7dc870ea235",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Between match nos. 335989 and 337000, how many times did a batsman score more than 3 runs during over no. 1, ball no. 1, and inning no. 1 of the matches?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-d4355c7e874f",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List down the ID of toss winners who decided to bat after winning the \"toss of the coin\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-d49ba13297fd",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which year do the majority of the players were born?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-415dcec0819f",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players bat with their left hands?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-cfae099043ce",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country is umpire TH Wijewardene from?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-67b4a3212fb2",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the players, what percentage are both captain and keeper?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "fe971e7f850a-4245ff53e14f",
+    "domain": "soccer_2016",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches in 2009 had win margins of less than 10?"
+        }
+      ]
+    }
+  }
+]

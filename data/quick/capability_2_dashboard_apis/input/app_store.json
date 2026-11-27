@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "08a8a30623c3-358afb472312",
+    "domain": "app_store",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the top 5 shopping apps with the most reviews."
+        }
+      ]
+    }
+  }
+]

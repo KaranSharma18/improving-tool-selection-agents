@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "840942187214-ceaf6863a206",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which author of the paper \"Incremental Extraction of Keyterms for Classifying Multilingual Documents in the Web\" is affiliated with National Taiwan University Department of Computer Science and Information Engineering Taiwan?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-3ea5e3bf8a63",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the paper \"Stitching videos streamed by mobile phones in real-time\" about?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-2f594c381608",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of author with the ID of 1722?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-6480257c8242",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please provide the full name of the conference where one of the papers of Jean-luc Hainaut were published."
+        }
+      ]
+    }
+  }
+]

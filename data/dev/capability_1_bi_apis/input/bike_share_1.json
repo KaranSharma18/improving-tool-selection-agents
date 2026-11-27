@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "10050cfaf017-72593e270fb3",
+    "domain": "bike_share_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out all end stations for a bicycle that were making a trip starting from 2nd at South Park station? Only retain the unique value."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "10050cfaf017-e0a24798f9e8",
+    "domain": "bike_share_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list bikes id were used in trips which start station were installed in 2013."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "10050cfaf017-10c56cc8cac7",
+    "domain": "bike_share_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names of the stations within Mountain View that were installed on 12/31/2013."
+        }
+      ]
+    }
+  }
+]

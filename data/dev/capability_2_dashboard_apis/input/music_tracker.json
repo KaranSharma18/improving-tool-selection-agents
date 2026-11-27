@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "afabd538bbfe-f721b8894412",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the releases with the tag \"1980s\", which one of them is the most downloaded? Please give its title."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-9e45c932920f",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many christmas albums were released in 2004?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-1e6393fbcdbe",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many releases are tagged \"1980s\"?"
+        }
+      ]
+    }
+  }
+]

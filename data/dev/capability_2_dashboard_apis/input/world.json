@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "486ea46224d1-35198be8873d",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the countries that officially use the English language, what country has the highest capital?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-4da72c010387",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many languages are there in the country where Tocantins district belongs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-2060f8f3e9bd",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has the most crowded city in the world?"
+        }
+      ]
+    }
+  }
+]

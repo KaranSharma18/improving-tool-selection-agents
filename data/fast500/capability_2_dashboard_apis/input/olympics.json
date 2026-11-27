@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "5caddc4c49de-78f0ff6b18fc",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which sport does the event \"Shooting Women's Trap\" belong to?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-ba1d2cc5ceb0",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "When did Roma host the Olympic Games?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-8d9fd1e09ae9",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of female competitors whose heights are over 170 that participated in the game in 1988?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-823e34891119",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What was the medal that Coleen Dufresne got?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-7868415c1ed4",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Compute the average height of competitors whose age ranges from 22 to 28."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-4b590529cc52",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Tell the weight of Dagfinn Sverre Aarskog."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-d4850eaa2b72",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many different events are there of Modern Pentathlon?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-604dd4a03b85",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Mention the height of people who belong to region id 7."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-ae5e52127473",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the name of the sport with the most events."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-c1a79acc674f",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the percentage of women who have participated in Equestrianism Mixed Three-Day Event, Individual."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-dc769938cad6",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which game has Jessica Carolina Aguilera Aguilera participated in? Give the id of the game."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-66cf601b66fe",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average age of the persons who participated in the 1992 Summer Games."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-ba2dc27ed49c",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of female athletes below 20s who participated in the 2002 Winter Olympic?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-8515515b83a4",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the name of the competitor id 90991."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-95e62de165d7",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many Olympic events did Michael Phelps II join in total? Find the percentage of the events where he won a gold medal."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-f7a60aeff399",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which cities beginning with the letter M have the Olympic Games been held?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5caddc4c49de-ffd4102e4115",
+    "domain": "olympics",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the 2014 Winter game, what is the percentage of competitors who age 28 years old?"
+        }
+      ]
+    }
+  }
+]

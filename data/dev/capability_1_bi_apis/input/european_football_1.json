@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "6d05804bb8d7-9bb074b18cce",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In how many matches in the Seria A division did both teams have equal goals?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-d132020330b6",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many matches played in the 2019 season of Scottish Championship league were ended with an equal result of 2-2?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6d05804bb8d7-edec4181914e",
+    "domain": "european_football_1",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many final-time home-team goals were there in total in all the matches of the Bundesliga division in the 2021 season?"
+        }
+      ]
+    }
+  }
+]

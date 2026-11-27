@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "6e317bcd6839-0db25de6cb28",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many customers have an address that is located in the city of Villeneuve-la-Garenne?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-e2198b9941eb",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many customers use a Yahoo! Mail e-mail address?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-f123c346b127",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which customer has the most addresses?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-e2fc57b96bce",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the ISBN and price of the book with book ID 7160."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-8a1c37ddc763",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the books ordered by Lucas Wyldbore, how many of them are over 300 pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-1ec141ebb2d7",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the title of the first book that was published in 1900?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-c577138991a9",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all orders updated in 2022, identify the percentage that has been returned."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-80d486070b2e",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the number of pages of the book in the order ID 1167?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-116b61357a04",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average price for the order line?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-2d453190054e",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which publisher published Barry Eisler's book?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-b77a479992cd",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the cost of the slowest and least expensive shipping method?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-df03e45ae646",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the full address of Ursola Purdy."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-e0591895a0e2",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On what dates were books ordered at a price of 16.54?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-b2279805b2a9",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Other than zero, what is the lowest price paid by a customer for an order?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-4b49678e2291",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Sum the total price of the orders for The Prophet book."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-e89042010cba",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On what date did the customers who live at number 460 of their respective streets place their orders?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-a072b78f7519",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all addresses provided by customers, identify the percentage that are not in use anymore."
+        }
+      ]
+    }
+  }
+]

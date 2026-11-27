@@ -64,6 +64,31 @@ class ChatRits(ChatOpenAI):
         rits_config.update(params)
         super().__init__(**rits_config)
 
+class ChatTamu(ChatOpenAI):
+    """[tamu-patch] TAMU AI gateway judge (OpenAI-compatible). Opt-in: JUDGE_BACKEND=tamu.
+
+    TAMU does not host openai/gpt-oss-120b (the model IBM uses for judging), so
+    scores from this backend are NOT directly comparable to official numbers.
+    Env: TAMU_API_KEY, TAMU_BASE_URL, JUDGE_MODEL (default protected.gpt-4.1-mini).
+    """
+
+    def __init__(self, config: dict):
+        api_key = os.getenv("TAMU_API_KEY")
+        base_url = os.getenv("TAMU_BASE_URL", "https://chat-api.tamu.ai/openai")
+        if not api_key:
+            raise ValueError("TAMU_API_KEY is required for JUDGE_BACKEND=tamu")
+        tamu_config = {
+            "model": config.get("model_name") or os.getenv("JUDGE_MODEL", "protected.gpt-4.1-mini"),
+            "api_key": api_key,
+            "base_url": base_url.rstrip("/"),
+            "temperature": 0,
+            "timeout": float(os.getenv("JUDGE_TIMEOUT_SECONDS", "120")),
+            "max_retries": int(os.getenv("JUDGE_MAX_RETRIES", "3")),
+        }
+        tamu_config.update(config.get("params", {}))
+        super().__init__(**tamu_config)
+
+
 class LLMJudge:
     """
     Interface you implement with your provider (OpenAI, vLLM, etc).
@@ -88,7 +113,9 @@ class LLMJudge:
             return ChatRits(config)
         if backend == "groq":
             return ChatGroq(config)
-        raise ValueError(f"Unsupported judge backend: {backend!r}. Expected 'groq' or 'rits'.")
+        if backend == "tamu":
+            return ChatTamu(config)
+        raise ValueError(f"Unsupported judge backend: {backend!r}. Expected 'groq', 'rits' or 'tamu'.")
 
     def invoke(self, prompt:str) -> str:
         res = self.llm.invoke(prompt).content
@@ -280,6 +307,7 @@ class CorrectnessJudge(LLMJudge):
 
         return {"explanation": explanation.strip(), "score": score_int}
 
+    @staticmethod  # [fix] was missing: any fenced/prose-wrapped judge JSON raised TypeError -> scored 0
     def _find_first_json_object(text: str) -> Optional[str]:
         """
         Returns the substring of the first top-level JSON object found in `text`,

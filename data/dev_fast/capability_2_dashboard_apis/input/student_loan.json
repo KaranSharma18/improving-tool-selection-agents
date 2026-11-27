@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "bc9218680ed5-3889fb396e76",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many unemployed students have never been absent?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-025d01715c07",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all students, calculate the percentage of disabled students."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-db70312362e9",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the students that have a payment due, how many students are unemployed?"
+        }
+      ]
+    }
+  }
+]

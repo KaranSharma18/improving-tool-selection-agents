@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "6e317bcd6839-66a1b4e0a9d9",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the publisher which published the most books, show its name."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-6f78f52d89d0",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the ISBN13 of all the books that have less than 140 pages and more than 135."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "6e317bcd6839-578ded38d595",
+    "domain": "books",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the publisher name of the book with ISBN 76092025986."
+        }
+      ]
+    }
+  }
+]

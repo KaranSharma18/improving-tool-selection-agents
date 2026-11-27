@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "1960f609e439-3d4fc920882c",
+    "domain": "codebase_comments",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the github address of the repository that contains files used by solution ID12?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1960f609e439-0d6d6d4fc882",
+    "domain": "codebase_comments",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please state the API calls for method number 10 and its intended course of action."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1960f609e439-3ccaa3e4fe4d",
+    "domain": "codebase_comments",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the tokenized name for the method \"Supay.Irc.Messages.KnockMessage.GetTokens\"."
+        }
+      ]
+    }
+  }
+]

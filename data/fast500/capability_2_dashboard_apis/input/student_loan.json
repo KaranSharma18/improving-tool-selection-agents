@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "bc9218680ed5-27a781775e2c",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out the number of female students who enlisted in the air force."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-20e33e47f73c",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all students that have been absent for 6 months."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-238d87317abf",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many of the unemployed students are disabled?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-9e096cd4cc14",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the number of students who are not disabled."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-54b98b5cf8dd",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many female students are disabled?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-c87ced81b29b",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name all disabled students that are enrolled in SMC."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-2070a721a426",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List out student names that enrolled in two schools and two organizations?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-f106a8266684",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the students that filed for bankruptcy, how many of them have been enrolled in OCC?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-3f2e573026ee",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average duration of absense of female students."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-99cfcb8e63b7",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many students are unemployed and have payment due?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-7c0af48753e3",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many disabled students are male?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-5106262a2649",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage difference between month 0 absence and month 9 absence?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-c2f1dd893d6e",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many disabled students have never been absent from school?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-c535bb1f8a8e",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the number of students who filed for bankruptcy and have payment due."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-43ac6b9751db",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average enlisted students per organization."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-845df5564b5b",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List at least 10 students who have no payment due and are enlisted in Fire Department organization."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "bc9218680ed5-ccad16b0547e",
+    "domain": "student_loan",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the students that have filed for bankruptcy, how many of them have been absent from school for over 5 months?"
+        }
+      ]
+    }
+  }
+]

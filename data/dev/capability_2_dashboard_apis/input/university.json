@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-ef123072f6e8",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the university name and ID of the university found in Turkey."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-96e3bb6f96f5",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many universities have at least 80,000 students in the year 2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-875bbf79500c",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Compute the average percentage of female students."
+        }
+      ]
+    }
+  }
+]

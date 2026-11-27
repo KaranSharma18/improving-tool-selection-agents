@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-fedf267170af",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many scenes are there in work id 7, act 1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-5e21c7f7b1d2",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list all of the character descriptions in paragraph 20."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-c8ab106752ea",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many scenes can be found in \"Twelfth Night, Or What You Will\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-e81442e8e0de",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the work numbers that are related to King Henry?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-8b6b8371f052",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Gives the average number of chapters in Shakespeare's 1599 work."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-652fd6c36572",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many of Shakespeare's works were finished before the year 1602?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-e8d8ff04541b",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In \"Florence. Without the walls. A tucket afar off\", what is the id of the character that was mentioned in \"His name, I pray you.\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-9375fe4fc490",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In Shakespeare's works between 1600 to 1610, how many of these have a character as a \"Third Servingman\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-a5b897103806",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the character's ID of the character that said the paragraph \"O my poor brother! and so perchance may he be.\""
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-7b3155706f04",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list all of the paragraphs that have the character name Aedile."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-5b2c77d3edfc",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many paragraphs are there in \"Ay, surely, mere the truth: I know his lady.\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-27c704e2f014",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the abbreviation name for the character \"Earl of Westmoreland\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-47eabaa52d2f",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many paragraphs are there in the chapter with the highest amount of scenes in act 1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-d01137840794",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many chapters have the name Gratiano as a character for \"friend to Antonio and Bassiano\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-43c1c42f060b",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many \"servant to Timon\" characters are there?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-1d1a9ac74420",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the character and work ID of the text \"Fear not thou, man, thou shalt lose nothing here.\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-18dc1edcdd1b",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the IDs of the paragraphs in which the character \"son to Tamora\" appears."
+        }
+      ]
+    }
+  }
+]

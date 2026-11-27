@@ -344,6 +344,12 @@ def _get_agent(capability_id: int, llm, tools, top_k_tools: int = 0, max_iterati
         kwargs["max_iterations"] = max_iterations
     if capability_id == 1:
         kwargs["initial_data_handle"] = "placeholder"
+    # [experiment-hook] opt-in agent variants for our experiments (see experiments/EXPERIMENTS.md).
+    # Unset VAKRA_AGENT_VARIANT = the official agent, unchanged.
+    variant = os.environ.get("VAKRA_AGENT_VARIANT", "").strip()
+    if variant:
+        from agents.agent_variants import build_agent_variant
+        return build_agent_variant(variant, **kwargs)
     return LangGraphReActAgent(**kwargs)
 
 

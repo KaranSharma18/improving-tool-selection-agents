@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "a823e527d383-607805570957",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the precise location of zip code 95819?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-87e58349eb89",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which brewery brewed the most sold root beer in 2015?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-faa757f1b5ba",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of reviews of all the root beer brands from \"CA\" State?"
+        }
+      ]
+    }
+  }
+]

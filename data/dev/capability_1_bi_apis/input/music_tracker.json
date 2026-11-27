@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "afabd538bbfe-f8391f72851d",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the titles of all the releases with the tag \"1980s\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-b439de6a9ec0",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name all the release titles of the \"ep's\" under the alternative tag."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-8edfc7628913",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many releases are tagged \"1980s\"?"
+        }
+      ]
+    }
+  }
+]

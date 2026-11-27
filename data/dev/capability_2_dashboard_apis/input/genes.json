@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "912d5f84749d-8d5e9882492b",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-6728ae814d43",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Of the genes whose phenotype and motif are nucleic acid metabolism defects, PS00107, what percentage perform positive interaction with another gene?"
+        }
+      ]
+    }
+  }
+]

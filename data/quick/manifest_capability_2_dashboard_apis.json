@@ -1,0 +1,50 @@
+{
+  "capability": 2,
+  "source": "data/train/capability_2_dashboard_apis",
+  "seed": 42,
+  "filters": {
+    "max_db_mb": 1000,
+    "max_answer_chars": 2000,
+    "max_call_s": 3.0
+  },
+  "skipped_domains": {
+    "bike_share_1": "db 5209 MB",
+    "codebase_comments": "db 4498 MB",
+    "coinmarketcap": "db 1508 MB",
+    "hockey": "excluded",
+    "movie_platform": "db 4311 MB",
+    "talkingdata": "db 1904 MB",
+    "world_development_indicators": "db 2452 MB"
+  },
+  "note": "QUICK smoke-test subset of the fast split.",
+  "n": 6,
+  "domains": 6,
+  "uuids": {
+    "app_store": [
+      "08a8a30623c3-358afb472312"
+    ],
+    "college_completion": [
+      "2b28654158b1-ce3bb5a67004"
+    ],
+    "disney": [
+      "34a533dfd727-14a3452db407"
+    ],
+    "menu": [
+      "398991009da1-d490e25252fb"
+    ],
+    "shakespeare": [
+      "ac8f8d8803cd-8c6e6915f504"
+    ],
+    "trains": [
+      "3e2b8f7655a2-8b1f601e2b29"
+    ]
+  },
+  "gt_call_seconds": {
+    "08a8a30623c3-358afb472312": 0.056,
+    "2b28654158b1-ce3bb5a67004": 0.042,
+    "34a533dfd727-14a3452db407": 0.05,
+    "398991009da1-d490e25252fb": 0.076,
+    "ac8f8d8803cd-8c6e6915f504": 0.039,
+    "3e2b8f7655a2-8b1f601e2b29": 0.032
+  }
+}

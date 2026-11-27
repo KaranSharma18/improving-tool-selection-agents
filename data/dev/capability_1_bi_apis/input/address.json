@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d80c9bf910f1-eceed056f982",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the zip codes and coordinates of the postal points under Allentown-Bethlehem-Easton, PA-NJ."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-1463c48e5ef2",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the code of the area with the largest Asian population?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d80c9bf910f1-3faef105023a",
+    "domain": "address",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the county that has the bad alias of Druid Hills."
+        }
+      ]
+    }
+  }
+]

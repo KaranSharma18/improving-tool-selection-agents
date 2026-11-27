@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "55b7e50368aa-1d7052d16ed6",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many businesses were founded after 1960 in a nation that wasn't independent?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-f5434b844104",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average population for all cities location at Baltic Sea?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-c20ead1ea950",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the greatest length of the border between 2 independent countries?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-5f1dd889f631",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which non capital city has the most people of all?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-1abaccb8bed3",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which country has the city of 114339 in population? Give the full name of the country."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-e5e6318722e7",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the coordinates of all the deserts whose area is in more than one country."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-05f7a921e6b9",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the deserts in the countries whose population is over 100000 and covers an area of under 500000."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-d8fa5ba86325",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please state the longest river that flows to the Mediterranean Sea."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-9956b1b89d29",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all the rivers finally flows to the sea of 540m in depth, which one has the longest length?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-55f82f2d6868",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which constitutional monarchy nations saw the greatest growth in the number of organizations after 1907?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-c19a1616dd3f",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the provincial capital of the province with a population of less than 80,000 that has the highest average population per area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-7fafb45bd21f",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide a list of all organisations with headquarters in London?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-654d8d51e5df",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the full name of ABEDA and when was it established?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-1eb7a44fda66",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What proportion of rivers have a length of more than 3,000 miles? Please provide the name of a Russian river that is more than 3,000 miles long."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-e27e0eb36227",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the countries whose agriculture takes up more than 40% of its GDP, how many of them have less than 2 mountains?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-0517539cb211",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities have a salt lake located in it?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "55b7e50368aa-b9bd6e3f0df3",
+    "domain": "mondial_geo",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the country in which Olsztyn is located, where is the capital?"
+        }
+      ]
+    }
+  }
+]

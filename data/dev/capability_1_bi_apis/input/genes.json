@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "912d5f84749d-d2c0982ba770",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the genes that are located in the plasma membrane, please list their number of chromosomes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-312780d3b08b",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many non-essential genes are located in the nucleus?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-18ae4d00c552",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the pairs of genes both from the class ATPases, what is the average expression correlation score?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-0dde410e1733",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many pairs of positively correlated genes are both non-essential?"
+        }
+      ]
+    }
+  }
+]

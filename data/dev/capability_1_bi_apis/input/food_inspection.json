@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "3683085b75b9-9ce5071dc1b0",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the names, risk categories and descriptions for the eateries with violation type ID of 103111."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-0b9b9a7f940c",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the total number of businesses with a tax code H25?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-7919b19c334d",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the owner's name of the of the business that violates 103156 on June 12, 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3683085b75b9-9abf73dcb27c",
+    "domain": "food_inspection",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the violations in 2016, how many of them have unscheduled inspections?"
+        }
+      ]
+    }
+  }
+]

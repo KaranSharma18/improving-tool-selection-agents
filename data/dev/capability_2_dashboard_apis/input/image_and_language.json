@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "3608e5ae1d0e-5343284eaabd",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which images have more than 20 object samples?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-6cb98b33a251",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many images have at least 25 attributes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-a203bb72b500",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many objects can you spot in image no. 72? What objects may be identified on the same image and within the bounding box represented as (341, 27, 42, 51)?"
+        }
+      ]
+    }
+  }
+]

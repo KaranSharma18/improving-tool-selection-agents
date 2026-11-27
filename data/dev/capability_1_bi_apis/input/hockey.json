@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "308738b8195d-f71f756e06b4",
+    "domain": "hockey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all players' given name who are good at both left and right hand and playing the forward position."
+        }
+      ]
+    }
+  }
+]

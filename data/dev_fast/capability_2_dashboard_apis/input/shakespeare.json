@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-8c6e6915f504",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many scenes are there in Act 5 of work ID 9?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-f27e31fb24ac",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the title and the characters name of the most recent work of Shakespeare."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-6be2d36df59a",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many chapters include the character name \"First Witch\"?"
+        }
+      ]
+    }
+  }
+]

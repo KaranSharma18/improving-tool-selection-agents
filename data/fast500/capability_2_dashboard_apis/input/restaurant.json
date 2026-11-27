@@ -1,0 +1,210 @@
+[
+  {
+    "uuid": "ee275d64dafc-e600457a2f50",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many streets with restaurants are there in the Northern California region?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-35dc8ca3c96e",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many deli in Belmont have a review rating of 2 or more?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-cde89628a9a4",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the bakeries, what is total number of bakery located at University Avenue, Palo Alto?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-6cf825ad8fd3",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the review of the restaurant at 8440 Murray Ave?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-a5497e2c3423",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What percentage of restaurants are from the Bay Area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-a73877eaf7d5",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restaurants can we find at number 871 on its street?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-25208f9caae9",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the Bay Area, what is the most common type of food served by restaurants?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-607a8b2f03d9",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the restaurants located on the street number ranges from 1000 to 2000, what is the percentage of Afghani restaurants are there?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-f771aac81b97",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In restaurants with a review of 2, how many restaurants have a street number below 500?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-3f49946b896a",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restaurants have not obtained a minimum of 3 in their reviews?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-9f383ead2ff4",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which county in northern California has the highest number of cities?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-47830e5957e0",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of restaurants in the Bay Area region that scored over 4 for the review rating?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-535242899694",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities are there in Monterey?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-34870e842ebb",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the street numbers where Aux Delices Vietnamese Restaurant are located."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-34b7cfa1ba35",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In how many counties is there a street called Appian Way?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-75d4ffea01e6",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many restaurants in the city of Richmond serve Mediterranean food?"
+        }
+      ]
+    }
+  }
+]

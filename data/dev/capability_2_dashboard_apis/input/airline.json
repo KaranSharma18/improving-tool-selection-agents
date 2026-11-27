@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "1b288c5c6dc9-cd8aed27adb3",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the description of the airports that have code that ends with number 3?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-d99fa6f5d0bc",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many airports have a code starting with the letter C?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-04517bc8fc33",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the description of the airline code 19049?"
+        }
+      ]
+    }
+  }
+]

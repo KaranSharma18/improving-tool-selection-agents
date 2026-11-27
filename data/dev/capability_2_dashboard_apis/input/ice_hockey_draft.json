@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d0d7be63ebc2-8a464b756bdb",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How tall is the player from Yale University who picked up 28 penalty minutes in the 2005-2006 season?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-f8885bb58e96",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the player who has the most NHL points in draft year."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-40279471b2b7",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the player and his team who made the playoffs in the 2006-2007 season of SuperElit league with the highest points."
+        }
+      ]
+    }
+  }
+]

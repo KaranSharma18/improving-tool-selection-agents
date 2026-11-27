@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "afabd538bbfe-e7573f679fb9",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many singles were released in 1979?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-f721b8894412",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the releases with the tag \"1980s\", which one of them is the most downloaded? Please give its title."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "afabd538bbfe-862ceefa8d73",
+    "domain": "music_tracker",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the tags of the top 5 least downloaded live albums?"
+        }
+      ]
+    }
+  }
+]

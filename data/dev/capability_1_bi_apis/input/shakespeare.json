@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-de1b7253ae53",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the title and the characters name of the most recent work of Shakespeare."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-7c66636ad742",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In \"Florence. Without the walls. A tucket afar off\", what is the id of the character that was mentioned in \"His name, I pray you.\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-0b5572c0554b",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many paragraphs are there in the chapter with the highest amount of scenes in act 1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-9ef561888d0e",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the character's ID of the character that said the paragraph \"O my poor brother! and so perchance may he be.\""
+        }
+      ]
+    }
+  }
+]

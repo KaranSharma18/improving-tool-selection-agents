@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "398991009da1-d490e25252fb",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many pages were there on the menu created on 17th November 1898?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-0e175865d8cd",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the menu with the highest number of pages?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "398991009da1-22c9e4e734a2",
+    "domain": "menu",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the numbers of the menu item which includes Fresh lobsters in every style and location where that dish was used on a menu."
+        }
+      ]
+    }
+  }
+]

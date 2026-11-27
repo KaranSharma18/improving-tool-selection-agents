@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "2b28654158b1-ce3bb5a67004",
+    "domain": "college_completion",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many 2-year private nonprofit schools in \"CT\" whose graduation rate falls below the average for the state?"
+        }
+      ]
+    }
+  }
+]

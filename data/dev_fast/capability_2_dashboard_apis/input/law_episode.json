@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "e71440999ce8-dbfb3de20d5a",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many credits have been displayed from episode 1 until 10?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-2aefc0d7ca48",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many episodes have not won any Law & Order series awards?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-606f35d1142a",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For season 9, episode 17 of the show Law and Order, how many roles have been included in the credit?"
+        }
+      ]
+    }
+  }
+]

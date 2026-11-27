@@ -1,0 +1,210 @@
+[
+  {
+    "uuid": "3608e5ae1d0e-7bf509b433db",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Define the onion's bounding box on image no. 285930."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-429cc3a6dd6f",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many images have objects with the attributes of polka dot?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-6cb98b33a251",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many images have at least 25 attributes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-75459d19032c",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many 'blue' attribute classes are there on image ID 2355735?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-de35d90e3c64",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which object has the highest attribute classes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-b0766292bafc",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the object class of the image with a bounding (422, 63, 77, 363)."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-4a19d260e620",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the ID of all images with objects that have multiple relations."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-9aae0f2fa7c5",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Indicate the bounding box of the image 8."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-efe3a3878fdb",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the total number of the attribute classes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-58fc5d27fc99",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "On image no. 20, identify the attribute ID that is composed of the highest number of objects."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-fcafb25647fc",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the object class of the image with a bounding box of 0, 0, 135, 212?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-6f8762c64839",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the coordinate of X and Y for the object with the attribute of 'sparse' in image 1."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-1124ee677f06",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many object samples are there in image no.1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-fd5679f6bbbd",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the object classes of image ID 36 with coordinates (0,0)."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-09b959953793",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the object class of the image with tallest bounding box."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-6032e691bc9a",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the attributes of the widest object in image 400?"
+        }
+      ]
+    }
+  }
+]

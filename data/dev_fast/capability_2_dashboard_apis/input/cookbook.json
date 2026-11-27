@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "ec134bf7bda5-9c85b8beb0bd",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the recipes from The California Tree Fruit Agreement, calculate the percentage of sodium-free recipes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-5ec39edd3fd9",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the ingredients that are rationed in the recipe with the highest carbohydrate content."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ec134bf7bda5-cda3e1d00cf1",
+    "domain": "cookbook",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which recipe needs the most frozen raspberries in light syrup? State its title."
+        }
+      ]
+    }
+  }
+]

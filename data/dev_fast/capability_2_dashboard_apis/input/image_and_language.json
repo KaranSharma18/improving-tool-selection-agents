@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "3608e5ae1d0e-b79455b495b2",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many images have over 20 object samples?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-69b32a2e6b2f",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What object class is in the X and Y coordinates of 126 and 363?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "3608e5ae1d0e-f86409a07ab5",
+    "domain": "image_and_language",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the Y coordinate of image ID 12, how many are 0?"
+        }
+      ]
+    }
+  }
+]

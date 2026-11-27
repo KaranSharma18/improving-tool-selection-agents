@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "840942187214-d54e0ff61164",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide any four valid Journal ID along with short name and full name of the papers which were made in 2013."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-56018c6fb6a2",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the year 2012, which conference had the most papers presented? Give the short name of the conference."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "840942187214-831dd0c67683",
+    "domain": "authors",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of papers published in the journal \"Molecular Brain\" every year from 2008 to 2011?"
+        }
+      ]
+    }
+  }
+]

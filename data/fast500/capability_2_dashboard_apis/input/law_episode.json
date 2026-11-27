@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "e71440999ce8-456156a052fb",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which episodes of the Law & Order have been nominated for the Primetime Emmy Awards?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-af96a3ace91f",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Write down the title, summary, and air date of the episode that garnered 72 10-star votes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-a0c12557a50f",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the full place of birth of Rene Chenevert Balcer?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-e8a6332f2a99",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the ratio of American casts on episode 2 of the series? Please include their roles."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-6640341fb051",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many episodes are there in the 9th season of Law and Order? Calculate the average number of casts per season of the said series."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-d4912d269ef2",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which region were the assistant location managers born?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-d59bba8073ce",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average ranking episodes that are nominated for an award?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-c42cf161d0ab",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Describe what happened in the episode of award no.296."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-18c4abfc9c34",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many nominations did Law and Order season 9, episode 20 get?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-8c0ca5069c4d",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the title of the episode that got the most 10-star votes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-3f312b3c34a0",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many keywords are there in the episode Disciple?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-7d17ca43ac9c",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the average number of cast members that appeared in the credit from the 185th to the 193rd episode."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-f0b31fb37f8d",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the episode rating with the most award won?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-5201dd78fb82",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which episode got the most 1 star votes? Give its title."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-4d89be694194",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the date of birth of the actor who played the role of a \"writer\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-4792031e4f34",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the keywords of the episode which received the 2nd-highest number of votes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-eeca3b1f3c90",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which episodes are nominated for an awards but not win?"
+        }
+      ]
+    }
+  }
+]

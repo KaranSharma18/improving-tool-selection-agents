@@ -44,3 +44,26 @@ parlant-data/
 # But still ignore any __pycache__ inside helpers/data
 helpers/data/**/__pycache__/
 gpt-oss-120b*
+# ---- Fork (improving tool selection on VAKRA capability 2)
+# Code and the small question sets are tracked. Results, reports and the large data are NOT pushed.
+!/data/
+/data/*
+!/data/dev/
+!/data/dev_fast/
+!/data/fast500/
+!/data/quick/
+# results and reports stay local
+output/
+results_archive/
+/experiments/*
+!/experiments/*.py
+/experiments/make_report_pdf.py
+*.pdf
+*.orig
+# secrets / sensitive files
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+.claude/

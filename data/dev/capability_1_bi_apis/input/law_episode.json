@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "e71440999ce8-46ae9d9f9b56",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average rating for each episode in season 9?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-02fac65c44a9",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who played the role of the \"president of NBC West Coast\" in the first episode?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "e71440999ce8-e9bff9d5e7a5",
+    "domain": "law_episode",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What role was Julia Roberts nominated for?"
+        }
+      ]
+    }
+  }
+]

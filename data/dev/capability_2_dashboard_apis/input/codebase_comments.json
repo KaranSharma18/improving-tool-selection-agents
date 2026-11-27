@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "1960f609e439-c0bf16f1b735",
+    "domain": "codebase_comments",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many XML format does the github address \"https://github.com/dogeth/vss2git.git\" have?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1960f609e439-317e25d485c2",
+    "domain": "codebase_comments",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the repository with '8094' watchers , how many solutions does it contain?"
+        }
+      ]
+    }
+  }
+]

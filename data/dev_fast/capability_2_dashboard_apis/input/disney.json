@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "34a533dfd727-9f13bc28e67b",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the highest grossing movie without a song?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-14a3452db407",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the top 5 highest-grossing Disney movies adjusted for inflation. Identify the percentage they contributed to the total of Disney's current gross."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "34a533dfd727-0a0e9a29dd4f",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the name of the movie which the song \"I Thought I Lost You\" is associated with."
+        }
+      ]
+    }
+  }
+]

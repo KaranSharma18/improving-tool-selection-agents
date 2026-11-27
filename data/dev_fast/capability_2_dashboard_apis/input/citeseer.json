@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "4ee813c5e32d-c8fb393c5a27",
+    "domain": "citeseer",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the paper which is cited most times and the paper which is cited least times? Also, find the number of times each one is cited."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "4ee813c5e32d-5aeb4edd7c2e",
+    "domain": "citeseer",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the most cited word? How many papers was that word cited in?"
+        }
+      ]
+    }
+  }
+]

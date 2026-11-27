@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "d14bbb0be92d-52d4caa3e475",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average BMI of an All-star player?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-ac5ad25c8629",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which player selected by Portland in 2nd draftRound won Rookie of the Year in 1971?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-f035a3675dc1",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which NBA team that didn't play in playoffs had the most winning rate in the 2000 NBA regular season?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-40fc0616a4cb",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players, in games played in 1990, achieved 50% or less of oRebounds than dRebounds."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-a2915db869d4",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which team did the all league rebound champion play in 1997? Give the full name of the team."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-d97f8211d155",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the player in 2011 who started every game he played, which team had the player who had the most steals?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-2920b4f3f166",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many All Star players who played in the 1973 season were black?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-7e435e01431c",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of the teams who had post season (playoff) were ranked number 1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-157b37e0cbe7",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many games did team of the scoring champion win in 2001 NBA season?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-236360fff81f",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the player who had the most rebounds throughout his allstar appearances, what was his weight and height?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-c03834b7dd69",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the youngest player who ever won \"Rookie of the Year\"."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-cdb95658985c",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the full name of the team that the 'NBA Coach of the Year' 1992 winner coached?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-ce49c3ebad95",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the Most improved Players awarded from 1985-1990, how many player whose country is USA?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-566bb3a12aaa",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the basketball players' BMI ranges?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-149b8cb228f1",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What's the name of the player in 1996 who had the most steals that didn't play in the playoffs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-f74d846ba9da",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which player, born in Winter Haven, played 12 minutes per season during the 1980s in the All-Stars?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d14bbb0be92d-f3fa3dd8495e",
+    "domain": "professional_basketball",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the team name and the total wins of the team in year 2005 which has greater winning from the previous year."
+        }
+      ]
+    }
+  }
+]

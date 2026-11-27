@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "1f58b1e965af-2cc320cd63d0",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the most expensive car?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-f13338dda99d",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars produced in 1975, provide IDs, names, and producing countries of the cars with the maximum number of cylinders."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-90d36f78b725",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars in the database are originated from Europe?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "capability": 2,
+  "source": "data/train/capability_2_dashboard_apis",
+  "seed": 42,
+  "filters": {
+    "max_db_mb": 1000,
+    "max_answer_chars": 2000,
+    "max_call_s": 3.0
+  },
+  "skipped_domains": {
+    "bike_share_1": "db 5209 MB",
+    "codebase_comments": "db 4498 MB",
+    "coinmarketcap": "db 1508 MB",
+    "hockey": "excluded",
+    "movie_platform": "db 4311 MB",
+    "talkingdata": "db 1904 MB",
+    "world_development_indicators": "db 2452 MB"
+  },
+  "note": "FAST subset: biased toward quick, small-answer questions; not representative.",
+  "n": 100,
+  "domains": 33,
+  "uuids": {
+    "address": [
+      "d80c9bf910f1-230546172545",
+      "d80c9bf910f1-0f502af6ab7a",
+      "d80c9bf910f1-dfc49185aed2"
+    ],
+    "airline": [
+      "1b288c5c6dc9-59c47fe2e311",
+      "1b288c5c6dc9-2a387d1d52ee",
+      "1b288c5c6dc9-de4fa652ae9c"
+    ],
+    "app_store": [
+      "08a8a30623c3-358afb472312",
+      "08a8a30623c3-7398221ad923",
+      "08a8a30623c3-09d0054b211d",
+      "08a8a30623c3-47ad9945c4bf"
+    ],
+    "authors": [
+      "840942187214-a81a05336e37",
+      "840942187214-bc5ea9bb76c7",
+      "840942187214-637346c3cc3e"
+    ],
+    "beer_factory": [
+      "a823e527d383-607805570957",
+      "a823e527d383-87e58349eb89",
+      "a823e527d383-faa757f1b5ba"
+    ],
+    "book_publishing_company": [
+      "5661cd917583-3180e622c0e8",
+      "5661cd917583-ba7d29f6f046",
+      "5661cd917583-328bfd5debb1"
+    ],
+    "books": [
+      "6e317bcd6839-66a1b4e0a9d9",
+      "6e317bcd6839-6f78f52d89d0",
+      "6e317bcd6839-578ded38d595"
+    ],
+    "cars": [
+      "1f58b1e965af-d252a07d5773",
+      "1f58b1e965af-6777f96d645a",
+      "1f58b1e965af-d922ab74fc4a"
+    ],
+    "citeseer": [
+      "4ee813c5e32d-c8fb393c5a27",
+      "4ee813c5e32d-5aeb4edd7c2e"
+    ],
+    "college_completion": [
+      "2b28654158b1-ce3bb5a67004",
+      "2b28654158b1-15f3ae033e5f",
+      "2b28654158b1-d83c2bd819dd"
+    ],
+    "computer_student": [
+      "39a28b2592a2-bf6251d668bb",
+      "39a28b2592a2-448cb3dd18ea",
+      "39a28b2592a2-c90a53d704ca"
+    ],
+    "cookbook": [
+      "ec134bf7bda5-9c85b8beb0bd",
+      "ec134bf7bda5-5ec39edd3fd9",
+      "ec134bf7bda5-cda3e1d00cf1"
+    ],
+    "disney": [
+      "34a533dfd727-9f13bc28e67b",
+      "34a533dfd727-14a3452db407",
+      "34a533dfd727-0a0e9a29dd4f"
+    ],
+    "european_football_1": [
+      "6d05804bb8d7-19ab87ebafba",
+      "6d05804bb8d7-30362253d76e",
+      "6d05804bb8d7-452b7861682a"
+    ],
+    "food_inspection": [
+      "3683085b75b9-fbd926908b14",
+      "3683085b75b9-a61589008103",
+      "3683085b75b9-a98ec617d3c0"
+    ],
+    "genes": [
+      "912d5f84749d-a9164b9fdbb7",
+      "912d5f84749d-a007fcfa399b",
+      "912d5f84749d-ad5b6b26f6de"
+    ],
+    "ice_hockey_draft": [
+      "d0d7be63ebc2-c86b000eb62a",
+      "d0d7be63ebc2-c4febc81ee58",
+      "d0d7be63ebc2-9ca8493d453d"
+    ],
+    "image_and_language": [
+      "3608e5ae1d0e-b79455b495b2",
+      "3608e5ae1d0e-69b32a2e6b2f",
+      "3608e5ae1d0e-f86409a07ab5"
+    ],
+    "law_episode": [
+      "e71440999ce8-dbfb3de20d5a",
+      "e71440999ce8-2aefc0d7ca48",
+      "e71440999ce8-606f35d1142a"
+    ],
+    "mental_health_survey": [
+      "bda6fb7cb839-cebd4caa6260",
+      "bda6fb7cb839-6aff0aaf9edc",
+      "bda6fb7cb839-b4a2d8f055dd"
+    ],
+    "menu": [
+      "398991009da1-d490e25252fb",
+      "398991009da1-0e175865d8cd",
+      "398991009da1-22c9e4e734a2"
+    ],
+    "mondial_geo": [
+      "55b7e50368aa-72cc32758756",
+      "55b7e50368aa-6439625f62ba",
+      "55b7e50368aa-76ec1018d042"
+    ],
+    "music_tracker": [
+      "afabd538bbfe-e7573f679fb9",
+      "afabd538bbfe-f721b8894412",
+      "afabd538bbfe-862ceefa8d73"
+    ],
+    "olympics": [
+      "5caddc4c49de-b444be751ada",
+      "5caddc4c49de-b1d9d64ab07c",
+      "5caddc4c49de-256e57879889"
+    ],
+    "professional_basketball": [
+      "d14bbb0be92d-5626f3b99819",
+      "d14bbb0be92d-0f09499cb717",
+      "d14bbb0be92d-cf9fa4cfe79f"
+    ],
+    "restaurant": [
+      "ee275d64dafc-8cf661f498b1",
+      "ee275d64dafc-9f52869dbfa3",
+      "ee275d64dafc-d2bcf3a6faee"
+    ],
+    "sales_in_weather": [
+      "4bbb5c2b3439-3482488f4894",
+      "4bbb5c2b3439-1ecbbe51abb4",
+      "4bbb5c2b3439-c091e749cd3b"
+    ],
+    "shakespeare": [
+      "ac8f8d8803cd-8c6e6915f504",
+      "ac8f8d8803cd-f27e31fb24ac",
+      "ac8f8d8803cd-6be2d36df59a"
+    ],
+    "soccer_2016": [
+      "fe971e7f850a-ec97b0a11820",
+      "fe971e7f850a-2636dafaaa44",
+      "fe971e7f850a-acbbff256ba9"
+    ],
+    "student_loan": [
+      "bc9218680ed5-3889fb396e76",
+      "bc9218680ed5-025d01715c07",
+      "bc9218680ed5-db70312362e9"
+    ],
+    "trains": [
+      "3e2b8f7655a2-dd6ae3a32c24",
+      "3e2b8f7655a2-74cf3aa94f35",
+      "3e2b8f7655a2-a3335fca405c",
+      "3e2b8f7655a2-8b1f601e2b29"
+    ],
+    "university": [
+      "adba6c0ec8a8-0076de334f41",
+      "adba6c0ec8a8-829af4c0a9cb",
+      "adba6c0ec8a8-004f6f2ae35b"
+    ],
+    "world": [
+      "486ea46224d1-39f533c5f128",
+      "486ea46224d1-2d2ab8af8bed",
+      "486ea46224d1-4d4daa233f16"
+    ]
+  },
+  "gt_call_seconds": {
+    "d80c9bf910f1-230546172545": 0.045,
+    "d80c9bf910f1-0f502af6ab7a": 0.063,
+    "d80c9bf910f1-dfc49185aed2": 0.042,
+    "1b288c5c6dc9-59c47fe2e311": 0.174,
+    "1b288c5c6dc9-2a387d1d52ee": 0.286,
+    "1b288c5c6dc9-de4fa652ae9c": 0.056,
+    "08a8a30623c3-358afb472312": 0.056,
+    "08a8a30623c3-7398221ad923": 0.059,
+    "08a8a30623c3-09d0054b211d": 0.136,
+    "08a8a30623c3-47ad9945c4bf": 0.13,
+    "840942187214-a81a05336e37": 0.224,
+    "840942187214-bc5ea9bb76c7": 0.754,
+    "840942187214-637346c3cc3e": 0.341,
+    "a823e527d383-607805570957": 0.044,
+    "a823e527d383-87e58349eb89": 0.041,
+    "a823e527d383-faa757f1b5ba": 0.039,
+    "5661cd917583-3180e622c0e8": 0.033,
+    "5661cd917583-ba7d29f6f046": 0.03,
+    "5661cd917583-328bfd5debb1": 0.028,
+    "6e317bcd6839-66a1b4e0a9d9": 0.045,
+    "6e317bcd6839-6f78f52d89d0": 0.041,
+    "6e317bcd6839-578ded38d595": 0.045,
+    "1f58b1e965af-d252a07d5773": 0.04,
+    "1f58b1e965af-6777f96d645a": 0.038,
+    "1f58b1e965af-d922ab74fc4a": 0.037,
+    "4ee813c5e32d-c8fb393c5a27": 0.05,
+    "4ee813c5e32d-5aeb4edd7c2e": 0.108,
+    "2b28654158b1-ce3bb5a67004": 0.042,
+    "2b28654158b1-15f3ae033e5f": 0.231,
+    "2b28654158b1-d83c2bd819dd": 0.053,
+    "39a28b2592a2-bf6251d668bb": 0.029,
+    "39a28b2592a2-448cb3dd18ea": 0.028,
+    "39a28b2592a2-c90a53d704ca": 0.042,
+    "ec134bf7bda5-9c85b8beb0bd": 0.05,
+    "ec134bf7bda5-5ec39edd3fd9": 0.049,
+    "ec134bf7bda5-cda3e1d00cf1": 0.054,
+    "34a533dfd727-9f13bc28e67b": 0.068,
+    "34a533dfd727-14a3452db407": 0.05,
+    "34a533dfd727-0a0e9a29dd4f": 0.053,
+    "6d05804bb8d7-19ab87ebafba": 0.046,
+    "6d05804bb8d7-30362253d76e": 0.055,
+    "6d05804bb8d7-452b7861682a": 0.042,
+    "3683085b75b9-fbd926908b14": 0.061,
+    "3683085b75b9-a61589008103": 0.043,
+    "3683085b75b9-a98ec617d3c0": 0.035,
+    "912d5f84749d-a9164b9fdbb7": 0.042,
+    "912d5f84749d-a007fcfa399b": 0.038,
+    "912d5f84749d-ad5b6b26f6de": 0.041,
+    "d0d7be63ebc2-c86b000eb62a": 0.049,
+    "d0d7be63ebc2-c4febc81ee58": 0.039,
+    "d0d7be63ebc2-9ca8493d453d": 0.035,
+    "3608e5ae1d0e-b79455b495b2": 0.168,
+    "3608e5ae1d0e-69b32a2e6b2f": 0.119,
+    "3608e5ae1d0e-f86409a07ab5": 0.04,
+    "e71440999ce8-dbfb3de20d5a": 0.053,
+    "e71440999ce8-2aefc0d7ca48": 0.045,
+    "e71440999ce8-606f35d1142a": 0.046,
+    "bda6fb7cb839-cebd4caa6260": 0.037,
+    "bda6fb7cb839-6aff0aaf9edc": 0.119,
+    "bda6fb7cb839-b4a2d8f055dd": 0.055,
+    "398991009da1-d490e25252fb": 0.076,
+    "398991009da1-0e175865d8cd": 0.078,
+    "398991009da1-22c9e4e734a2": 1.206,
+    "55b7e50368aa-72cc32758756": 0.044,
+    "55b7e50368aa-6439625f62ba": 0.025,
+    "55b7e50368aa-76ec1018d042": 0.027,
+    "afabd538bbfe-e7573f679fb9": 0.064,
+    "afabd538bbfe-f721b8894412": 0.07,
+    "afabd538bbfe-862ceefa8d73": 0.086,
+    "5caddc4c49de-b444be751ada": 0.07,
+    "5caddc4c49de-b1d9d64ab07c": 0.058,
+    "5caddc4c49de-256e57879889": 0.071,
+    "d14bbb0be92d-5626f3b99819": 0.055,
+    "d14bbb0be92d-0f09499cb717": 0.056,
+    "d14bbb0be92d-cf9fa4cfe79f": 0.049,
+    "ee275d64dafc-8cf661f498b1": 0.046,
+    "ee275d64dafc-9f52869dbfa3": 0.082,
+    "ee275d64dafc-d2bcf3a6faee": 0.05,
+    "4bbb5c2b3439-3482488f4894": 0.108,
+    "4bbb5c2b3439-1ecbbe51abb4": 0.117,
+    "4bbb5c2b3439-c091e749cd3b": 0.048,
+    "ac8f8d8803cd-8c6e6915f504": 0.039,
+    "ac8f8d8803cd-f27e31fb24ac": 0.054,
+    "ac8f8d8803cd-6be2d36df59a": 0.053,
+    "fe971e7f850a-ec97b0a11820": 0.033,
+    "fe971e7f850a-2636dafaaa44": 0.041,
+    "fe971e7f850a-acbbff256ba9": 0.034,
+    "bc9218680ed5-3889fb396e76": 0.066,
+    "bc9218680ed5-025d01715c07": 0.061,
+    "bc9218680ed5-db70312362e9": 0.061,
+    "3e2b8f7655a2-dd6ae3a32c24": 0.044,
+    "3e2b8f7655a2-74cf3aa94f35": 0.051,
+    "3e2b8f7655a2-a3335fca405c": 0.033,
+    "3e2b8f7655a2-8b1f601e2b29": 0.032,
+    "adba6c0ec8a8-0076de334f41": 0.057,
+    "adba6c0ec8a8-829af4c0a9cb": 0.052,
+    "adba6c0ec8a8-004f6f2ae35b": 0.08,
+    "486ea46224d1-39f533c5f128": 0.046,
+    "486ea46224d1-2d2ab8af8bed": 0.05,
+    "486ea46224d1-4d4daa233f16": 0.047
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "34a533dfd727-14a3452db407",
+    "domain": "disney",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the top 5 highest-grossing Disney movies adjusted for inflation. Identify the percentage they contributed to the total of Disney's current gross."
+        }
+      ]
+    }
+  }
+]

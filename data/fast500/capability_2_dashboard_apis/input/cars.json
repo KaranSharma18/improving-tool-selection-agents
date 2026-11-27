@@ -1,0 +1,236 @@
+[
+  {
+    "uuid": "1f58b1e965af-07f392aecd0f",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list the weights of all the cars with the price over $40000."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-457413409473",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars with 8 cylinders, what is the name of the one that's the most expensive?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-8759f4dc7d5e",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars with an acceleration of over 10 miles per squared hour, how many of them cost more than $20000 and less than $30000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-f326c1fe92a4",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the acceleration of the most expensive car?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-bdd730ead3e0",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names and prices of the cars with model 82 and mileage per gallon of greater than 30."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-edc9cb1a7851",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars in the database are originated from Europe?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-d4cb6444eb8d",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the miles per square hour of the cheapest car produced by the USA?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-8c2033bc17d3",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average price of cars with 8 cylinders?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-545a1a49fa7c",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cars with horsepower greater than 200 were produced in 1975?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-c90793c5b70c",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which is the most fuel efficient car in 1975?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-b357a1700f89",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the model year of the heaviest car."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-5a8a1a099899",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the cars with an engine displacement of no less than 400 cubic millimeter, how many cars cost at least 30,000?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-636d94873850",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which Dodge car is the cheapest?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-1ebd1b08523b",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the price of Ford cars from model 1970 to 1980."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-52b75935f39a",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How much is the car with the highest sweep volume?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-b7e924d37aea",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the miles per gallon of the most expensive car?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-11e88a5e4d8d",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cylinders does the cheapest car have?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1f58b1e965af-06a0fc3a11e3",
+    "domain": "cars",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which year did Europe produce the most cars?"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "486ea46224d1-bca6fd26a26e",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities are there in the country ruled by Kostis Stefanopoulos?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-c978848610f7",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the life expectancy of residents in the most crowded city?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-e518c7113a14",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many countries have a life expectancy of 75.1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-26bbee08e426",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many percent of countries in North America use English?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-ebb70242206e",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities are there in England?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-6a4d1199270b",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities are there in the country with the largest surface area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-83d55dec07c8",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many countries have Socialistic Republic form of government?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-4da72c010387",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many languages are there in the country where Tocantins district belongs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-5d697e51dcf1",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the districts that belong to the country with the lowest surface area?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-64b231b3c764",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the district of the city with a population of 201843."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-690dbbbe8b4e",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the life expectancy of the people living in Calama city?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-4e4464efb2c4",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the district of Zaanstad?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-51fe96412333",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the local name of the country where \"The Valley\" city belongs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-5017069ddb75",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List any five countries which use English as an official language."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-c2c02d54b850",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cities are in the Philippines?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-13966cb71fd6",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What city has the highest population?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-f326caa30c39",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the surface area of the country where Sutton Coldfield city belongs?"
+        }
+      ]
+    }
+  }
+]

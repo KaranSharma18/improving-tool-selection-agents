@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "a823e527d383-21890a1d8365",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average unit profit for wholesalers of canned beers?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-58927c293913",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In the female customers, how many bought root beer that contains artificial sweetener?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-452348467ece",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the root beer brand with the most 5 star ratings, what is the name of the brewery?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-a5dbd0276e81",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the root beer brand which got the review with the content of \"The quintessential dessert root beer. No ice cream required.\", what is the current retail price of the root beer?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-17702cb458ce",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the transactions made in July, 2014, how many of them were made by a male customer?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-faaf114db987",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the root beer brands that do not advertise on Twitter, how many of them have root beers sold in August, 2014?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-f4d66e96886c",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "State the coordinate of Sac State American River Courtyard."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-bfac016e0fe3",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the customers not subscribed to the mailing list, what percentage has given three or more stars in a review?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-fb118f9bfec1",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which of the root beer brand have the lowest purchase?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-2b13a1b76a49",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many brands of root beers are available in cans and contain corn syrup and artificial sweeteners?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-34a64fa8ab29",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the root beer brand that has the longest history?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-9ab4c77ef1ca",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many breweries are located in North America?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-f2acfdc2532d",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Find the brand Id of the root beer which has the most number of customers who gave 1-star ratings."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-35a62045b469",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which brand has the lowest star rating with a \"Too spicy!\" review?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-085844c8efe7",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which city is the brewery AJ Stephans Beverages located?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-4966b37cb80c",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What star rating is the most common for beers containing corn syrup?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "a823e527d383-8ad4ead162b3",
+    "domain": "beer_factory",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many female customers permit the company to send regular emails to them?"
+        }
+      ]
+    }
+  }
+]

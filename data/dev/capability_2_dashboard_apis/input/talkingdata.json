@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "35a1befb81d1-165e3d1480b3",
+    "domain": "talkingdata",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the ratio of active and inactive app users of the event ID \"58\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "35a1befb81d1-9ea27511fa5c",
+    "domain": "talkingdata",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many users are there in the Home Decoration category?"
+        }
+      ]
+    }
+  }
+]

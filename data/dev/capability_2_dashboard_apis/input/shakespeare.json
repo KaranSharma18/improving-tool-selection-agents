@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "ac8f8d8803cd-c8ab106752ea",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many scenes can be found in \"Twelfth Night, Or What You Will\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-9375fe4fc490",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In Shakespeare's works between 1600 to 1610, how many of these have a character as a \"Third Servingman\"?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ac8f8d8803cd-af9ee6c7c4cc",
+    "domain": "shakespeare",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average number of characters in all the works of Shakespeare?"
+        }
+      ]
+    }
+  }
+]

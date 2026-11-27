@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "308738b8195d-6429b9d5106c",
+    "domain": "hockey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is given name for player 'aebisda01'. Calculate the average time in minutes for the all his games played as goaltender."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "308738b8195d-0c07ef2aff10",
+    "domain": "hockey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the teams that played in 1922's Stanley Cup finals, how many of them had over 20 points in that year?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "308738b8195d-78820413207f",
+    "domain": "hockey",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the position of the 9th oldest hockey player?"
+        }
+      ]
+    }
+  }
+]

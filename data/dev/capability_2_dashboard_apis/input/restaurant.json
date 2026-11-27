@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "ee275d64dafc-a450caf941c9",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list all of the restaurants that serve European food."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "ee275d64dafc-47830e5957e0",
+    "domain": "restaurant",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of restaurants in the Bay Area region that scored over 4 for the review rating?"
+        }
+      ]
+    }
+  }
+]

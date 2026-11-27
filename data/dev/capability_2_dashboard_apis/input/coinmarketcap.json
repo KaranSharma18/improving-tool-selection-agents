@@ -1,0 +1,28 @@
+[
+  {
+    "uuid": "06e387dae8db-8e508ddc5aba",
+    "domain": "coinmarketcap",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the coin and date of transactions with the greatest decline in percent change in 1 hour."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "06e387dae8db-6a51b1994273",
+    "domain": "coinmarketcap",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the coin with the highest price?"
+        }
+      ]
+    }
+  }
+]

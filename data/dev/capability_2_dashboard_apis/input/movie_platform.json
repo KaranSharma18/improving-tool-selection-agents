@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "31d9743578dc-52e07efd510d",
+    "domain": "movie_platform",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "When was the first movie of the director who directed the highest number of movies released and what is the user id of the user who received the highest number of comments related to the critic made by the user rating the movie?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "31d9743578dc-9026a89ee09d",
+    "domain": "movie_platform",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the movie with the most ratings."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "31d9743578dc-ef7d5a49b49e",
+    "domain": "movie_platform",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the name of the list that was updated most recently?"
+        }
+      ]
+    }
+  }
+]

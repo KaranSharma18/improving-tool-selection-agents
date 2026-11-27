@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "486ea46224d1-89713bb41695",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many countries have a life expectancy of 75.1?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-cd809c9ef7fa",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which continent does the country with the smallest surface area belongs?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "486ea46224d1-7a8a6fb36324",
+    "domain": "world",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What country has the largest surface area?"
+        }
+      ]
+    }
+  }
+]

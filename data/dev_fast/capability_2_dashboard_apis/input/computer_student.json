@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "39a28b2592a2-bf6251d668bb",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the professor who advised student no.6, please list the IDs of the courses he or she teaches."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-448cb3dd18ea",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the courses taught by the advisors who gave advice to student with ID 376?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "39a28b2592a2-c90a53d704ca",
+    "domain": "computer_student",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the ID of all professors who are not faculty member along with the courses taught by him/her."
+        }
+      ]
+    }
+  }
+]

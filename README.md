@@ -1,3 +1,25 @@
+# Improving tool-selection agents on VAKRA (capability 2)
+
+> **This is a fork of [IBM/vakra](https://github.com/IBM/vakra)** used for a course project on improving AI agents
+> at *tool selection* (VAKRA capability 2, "ST2"). The original README follows below, unchanged.
+> Licence: the original work is © IBM Research under
+> [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); this fork and its changes are shared under
+> the same licence (see `LICENSE`).
+
+**What was added** (the official agent and evaluator code paths are unchanged unless a switch is set):
+
+- A run pipeline with progress tracking, retries, scoring and failure analysis: `run_baseline.sh`,
+  `baseline_helpers.py`, `analyze_failures.py`, `make_fast_split.py`, `make_dev_split.py`.
+- Opt-in agent variants in `agents/agent_variants.py`: *graceful finish* (answer at the step limit) and
+  *value hints* (on an empty tool result, tell the model which spelling of a value the data uses).
+- Support for the Texas A&M AI gateway (OpenAI-compatible) as agent and judge backend, plus small fixes
+  (`agents/llm.py`, `evaluator/judge.py`).
+- Analysis and experiment scripts in `experiments/`, and the question sets used (`data/dev_fast`, `data/fast500`, …).
+  The large VAKRA data is not included; get it with `make download`. Run outputs and reports are kept locally
+  and are not part of this repository.
+
+---
+
 # 🔷 VAKRA: A Benchmark for Evaluating Multi-Hop, Multi-Source Tool-Calling in AI Agents
 **VAKRA** (e**V**aluating **A**PI and **K**nowledge **R**etrieval **A**gents using multi-hop, multi-source dialogues) is a tool-grounded, executable benchmark designed to evaluate how well AI agents reason end-to-end in enterprise-like settings.
 

@@ -1,0 +1,54 @@
+[
+  {
+    "uuid": "5661cd917583-4b2d539ed90b",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all the titles and year to date sales by author who are not on contract."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-df184354abd3",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which job level is O'Rourke at?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-be77953010d5",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name all employees who were hired before year 1990."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-3db42fe063eb",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all employees, who have job level greater than 200. State the employee name and job description."
+        }
+      ]
+    }
+  }
+]

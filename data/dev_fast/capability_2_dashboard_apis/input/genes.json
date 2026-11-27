@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "912d5f84749d-a9164b9fdbb7",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the pairs of genes with one having 8 chromosomes and the other having 6 chromosomes, what is the highest expression correlation score?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-a007fcfa399b",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the pairs of genes that are not from the class of motorproteins, how many of them are negatively correlated?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "912d5f84749d-ad5b6b26f6de",
+    "domain": "genes",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Lists all genes by identifier number located in the cytoplasm and whose function is metabolism."
+        }
+      ]
+    }
+  }
+]

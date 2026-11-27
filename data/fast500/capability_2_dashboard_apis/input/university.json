@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "adba6c0ec8a8-1b8764433cf9",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all universities, how many female students were there in 2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-96e3bb6f96f5",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many universities have at least 80,000 students in the year 2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-2ada8bb01560",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Give the year where a university had the lowest number of students."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-129165b7895a",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the name of country id 66."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-6bd82083bda4",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names of all the universities that have no less than 50,000 students in the year 2012."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-00289ebba649",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In years 2011 to 2013, what is the total number of female students in university ID 40?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-8087c1c12a8d",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Show the name of the university with the lowest number of students in 2015."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-ac1c4d587fa7",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the ID of university with the largest percentage of international students?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-616675052d52",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the name of the university with the highest number of male students."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-8a38abab78c8",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many criteria belong to ranking system ID 3?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-530d9571da4e",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many criteria are associated with ranking system Center for World University Rankings?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-b79f172e4fa7",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Provide the ranking system ID of the Center for World University Rankings."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-e74e05d0cf9f",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Calculate the number of female students at Arizona State University in 2014."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-ff33ee68b730",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the university that had the most students in 2011."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-ddbe96f867c6",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many students were there in university ID 1 in 2011?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-9cb38c31f3fa",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the average score of all universities in 2012?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "adba6c0ec8a8-15febd29cdb2",
+    "domain": "university",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "In which country does the most populated university in 2014 located ?"
+        }
+      ]
+    }
+  }
+]

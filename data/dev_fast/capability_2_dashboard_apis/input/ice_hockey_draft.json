@@ -1,0 +1,41 @@
+[
+  {
+    "uuid": "d0d7be63ebc2-c86b000eb62a",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who has played the most game plays in the 2000-2001 season of the International league?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-c4febc81ee58",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the players who played 72 games, how many are left-shooters?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-9ca8493d453d",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the Italian players, who has the shortest height?"
+        }
+      ]
+    }
+  }
+]

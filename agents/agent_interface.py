@@ -320,10 +320,10 @@ INITIAL DATA:
 
                 elif msg_class == "AIMessage":
                     if msg.content:
-                        final_content = msg.content
+                        final_content = _vakra_as_text(msg.content)
                     response_messages.append(Message(
                         role="assistant",
-                        content=msg.content or msg.additional_kwargs.get("reasoning")
+                        content=_vakra_as_text(msg.content) or msg.additional_kwargs.get("reasoning")
                         ))
 
                     if hasattr(msg, "tool_calls") and msg.tool_calls:
@@ -443,3 +443,21 @@ def create_agent(
     resolved_model = model or default_models.get(provider, "")
     llm = create_llm(provider=provider, model=resolved_model, **kwargs)
     return LangGraphReActAgent(llm=llm, tools=tools)
+
+
+# [gemini-patch] answer-as-text
+def _vakra_as_text(content):
+    """Flatten LangChain message content (str or list of blocks) to plain text."""
+    if content is None:
+        return ""
+    if isinstance(content, str):
+        return content
+    if isinstance(content, list):
+        parts = []
+        for block in content:
+            if isinstance(block, str):
+                parts.append(block)
+            elif isinstance(block, dict) and block.get("type") == "text":
+                parts.append(block.get("text", ""))
+        return "".join(parts)
+    return str(content)

@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "5661cd917583-d7957aee0019",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For all authors from CA who are not on contract, which title of his/hers has the most year to date sales."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-fe3fd8efe7fc",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the stores that have ordered the book \"Life Without Fear\", how many of them are located in Massachusetts?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-8469f8038000",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Tell me about the information of the French publisher."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-f298d9da33fe",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all titles which have year to date sales higher than the average order by pubisher name."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-0627a761f392",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List all titles with sales of quantity more than 20 and store located in the CA state."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-350f7e53405f",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the titles with royalty percentage, which title has the greatest royalty percentage. State it's minimum range to enjoy this royalty percentage."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-aee91dc7f918",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What's the royalty for the bestseller book?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-46ae3fdbba94",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the store with ID 7066 and calculate the percentage of the the quantity ordered that were on 'Net 30' payment terms."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-71badc272c16",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the store with the highest quantity in sales? What is the least quantity title from the store's sale?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-b27f34e146f3",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all the employees, how many percent more for the publishers than designers?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-7ccf7f4c5301",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the top five titles that sold more than average and list them in descending order of the number of sales in California stores?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-d111318ac78a",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the title with the most ordered quantity in year 1992?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-d9b5e7d6d3b4",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which type of book had the most pre-paid amount?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-5b40fdea2c71",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the publisher that has published the most expensive book?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-1010f751f563",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Which date has the most ordered quantity? What is the total order quantity on that day?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-127126dc8c6d",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the highest level of job to get to for the employee who got hired the earliest?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "5661cd917583-e90a9e7baf21",
+    "domain": "book_publishing_company",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the quantities, what percent more did the store in Fremont sell than the store in Portland in 1993?"
+        }
+      ]
+    }
+  }
+]

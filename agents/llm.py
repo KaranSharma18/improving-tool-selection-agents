@@ -383,10 +383,60 @@ def create_llm(
                 "an OpenAI model."
             )
 
-        return ChatOpenAI(
+        # [gemini-patch] Gemini 3.x requires thought signatures to be echoed back
+        # on tool calls; ChatOpenAI drops them, Google's own client keeps them.
+        if (model or "").startswith(("gemini", "models/gemini")):
+            from langchain_google_genai import ChatGoogleGenerativeAI
+            gemini_kwargs = {}
+            # [gemini-patch] free-tier pacing, opt-in via env (unset = library defaults).
+            # GEMINI_RPM: max requests/minute from this process (client-side limiter).
+            # GEMINI_MAX_RETRIES: total attempts per request (1 = no retry). Library
+            #   default is 6, which silently burns minutes of the agent timeout on 429s.
+            rpm = float(os.environ.get("GEMINI_RPM", "0") or 0)
+            if rpm > 0:
+                from langchain_core.rate_limiters import InMemoryRateLimiter
+                gemini_kwargs["rate_limiter"] = InMemoryRateLimiter(
+                    requests_per_second=rpm / 60.0,
+                    check_every_n_seconds=0.2,
+                    max_bucket_size=1,
+                )
+            if os.environ.get("GEMINI_MAX_RETRIES"):
+                gemini_kwargs["max_retries"] = max(1, int(os.environ["GEMINI_MAX_RETRIES"]))
+            return ChatGoogleGenerativeAI(
+                model=model,
+                temperature=temperature,
+                google_api_key=os.environ.get("GOOGLE_API_KEY") or resolved_key,
+                **gemini_kwargs,
+            )
+
+        # [tamu-patch] opt-in, env-gated; unset = original behaviour.
+        # LLM_RPM: client-side request pacing (requests/minute) for this client.
+        # OPENAI_COMPAT_NO_NULL_CONTENT=1: some OpenAI-compatible gateways (TAMU AI)
+        #   reject assistant messages with "content": null (valid in the OpenAI
+        #   spec, and what LangChain sends for tool-call-only turns) with HTTP 422.
+        openai_kwargs = {}
+        llm_rpm = float(os.environ.get("LLM_RPM", "0") or 0)
+        if llm_rpm > 0:
+            from langchain_core.rate_limiters import InMemoryRateLimiter
+            openai_kwargs["rate_limiter"] = InMemoryRateLimiter(
+                requests_per_second=llm_rpm / 60.0,
+                check_every_n_seconds=0.2,
+                max_bucket_size=1,
+            )
+        if os.environ.get("LLM_MAX_RETRIES"):
+            openai_kwargs["max_retries"] = int(os.environ["LLM_MAX_RETRIES"])
+        # LLM_USAGE_LOG=<path>: append one JSON line per request with token usage (cost tracking).
+        if os.environ.get("LLM_USAGE_LOG"):
+            openai_kwargs["callbacks"] = [_usage_logger(os.environ["LLM_USAGE_LOG"])]
+        chat_cls = ChatOpenAI
+        if os.environ.get("OPENAI_COMPAT_NO_NULL_CONTENT") == "1":
+            chat_cls = _no_null_content_cls()
+
+        return chat_cls(
             model=model or "gpt-4.1",
             temperature=temperature,
             api_key=resolved_key,
+            **openai_kwargs,
         )
 
     elif provider == "litellm":
@@ -475,3 +525,51 @@ def create_llm(
             "Must be one of: 'rits', 'ollama', 'anthropic', 'openai', "
             "'litellm', 'watsonx'"
         )
+
+
+# [tamu-patch] see create_llm(): only used when OPENAI_COMPAT_NO_NULL_CONTENT=1
+def _no_null_content_cls():
+    from langchain_openai import ChatOpenAI
+
+    class _NoNullContentChatOpenAI(ChatOpenAI):
+        """ChatOpenAI that sends "" instead of null for empty assistant content."""
+
+        def _get_request_payload(self, input_, *, stop=None, **kwargs):
+            payload = super()._get_request_payload(input_, stop=stop, **kwargs)
+            for m in payload.get("messages", []):
+                if m.get("role") == "assistant" and m.get("content") is None:
+                    m["content"] = ""
+            return payload
+
+    return _NoNullContentChatOpenAI
+
+
+# [tamu-patch] see create_llm(): only used when LLM_USAGE_LOG is set
+def _usage_logger(path):
+    import json
+    import time
+    from langchain_core.callbacks import BaseCallbackHandler
+
+    class _UsageLogger(BaseCallbackHandler):
+        """Appends {"ts", "model", "input", "output", "cached", "reasoning"} per LLM request."""
+
+        def on_llm_end(self, response, **kwargs):
+            try:
+                for gens in response.generations:
+                    for g in gens:
+                        u = getattr(getattr(g, "message", None), "usage_metadata", None) or {}
+                        meta = getattr(getattr(g, "message", None), "response_metadata", {}) or {}
+                        rec = {
+                            "ts": round(time.time(), 3),
+                            "model": meta.get("model_name") or meta.get("model"),
+                            "input": u.get("input_tokens"),
+                            "output": u.get("output_tokens"),
+                            "cached": (u.get("input_token_details") or {}).get("cache_read"),
+                            "reasoning": (u.get("output_token_details") or {}).get("reasoning"),
+                        }
+                        with open(path, "a") as f:
+                            f.write(json.dumps(rec) + "\n")
+            except Exception:  # never let accounting break a run
+                pass
+
+    return _UsageLogger()

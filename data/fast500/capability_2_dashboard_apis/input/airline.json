@@ -1,0 +1,184 @@
+[
+  {
+    "uuid": "1b288c5c6dc9-a20c70cdde8a",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the only flight destination for flights from Albany?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-e330cfee80e8",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Please list any three airports with their codes."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-8f7e5140ad6f",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the origin airport id that recorded the longest delay due to a late aircraft?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-fb1a93f9ff08",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many cancelled flights are there?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-d99fa6f5d0bc",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many airports have a code starting with the letter C?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-6e77450e427b",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the number of air carriers in the database?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-10b51bd4be26",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the airport description of the airport code A11?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-f4cf3f8251f5",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the code of Mississippi Valley Airlines?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-8e1dacf19f0b",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "For the flight from ATL to PHL on 2018/8/1 that scheduled local departure time as \"2040\", which air carrier does this flight belong to?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-6a5df23a9557",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among the flights with air carrier named Republic Airline, how many of the flights have departure delay of 30 minutes and above?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-04517bc8fc33",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the description of the airline code 19049?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-4080dd2e4ef6",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the percentage of flights which landed at Pittsburgh were faster than scheduled?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-7710d862165c",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What are the codes of the airport found in Ankara, Turkey?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "1b288c5c6dc9-0fbbef250f11",
+    "domain": "airline",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How long was the longest minute delay caused by a weather problem in airport id 12264?"
+        }
+      ]
+    }
+  }
+]

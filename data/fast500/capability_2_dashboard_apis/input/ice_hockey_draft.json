@@ -1,0 +1,223 @@
+[
+  {
+    "uuid": "d0d7be63ebc2-25632b5ae436",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names of all players in team Avangard Omsk in season 2000-2001."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-bd5f0fb30057",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many teams did the heaviest player drafted by Arizona Coyotes have played for?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-93fb98541143",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the player who had the most goals for team Rimouski Oceanic in playoff."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-49d070fa6dd3",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players were drafted by Arizona Coyotes whose height reaches 195 centimeters?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-1558504d6900",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "List the names of all players from Avangard Omsk that have played for playoffs in season 2000-2001."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-40279471b2b7",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the player and his team who made the playoffs in the 2006-2007 season of SuperElit league with the highest points."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-624bbbd69757",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who among the players in season 2000-2001 has committed the highest rule violations or penalty minutes?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-817b9ebeecd8",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players, who were drafted by Anaheim Ducks in 2008, have played for U.S. National U18 Team?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-75c43026b65f",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the weight of the player with the longest time on ice in the player\u2019s first 7 years of NHL career in kilograms?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-0a3108ec67e1",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the Chilliwack Chiefs players who have scored 100 points or more in the NHL."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-f9add39752ac",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Who is the youngest player to have played during the 1997-1998 season for OHL League?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-eeb130be7fb8",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Among all the teams that made the playoffs in the 2007-2008 season, identify the percentage that played over 20 games."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-4cc6aff15388",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Name the player who scored the most goals in a single game in the 2007-2008 season of WHL?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-d15688edf64b",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Identify the players with the same height as Brian Gionta. How tall are they?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-bb92532964fa",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "Identify the name and position of the player who has committed the most rule violations."
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-2bc6f3e9f954",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "How many players weigh more than 90 kg?"
+        }
+      ]
+    }
+  },
+  {
+    "uuid": "d0d7be63ebc2-0ef69e59ec63",
+    "domain": "ice_hockey_draft",
+    "num_turns": 1,
+    "dialogue": {
+      "turns": [
+        {
+          "turn_id": 0,
+          "query": "What is the weight in kilograms of the player with the highest number of goal differential of all time?"
+        }
+      ]
+    }
+  }
+]
