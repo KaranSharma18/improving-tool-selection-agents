@@ -10,8 +10,9 @@
 
 - A run pipeline with progress tracking, retries, scoring and failure analysis: `run_baseline.sh`,
   `baseline_helpers.py`, `analyze_failures.py`, `make_fast_split.py`, `make_dev_split.py`.
-- Opt-in agent variants in `agents/agent_variants.py`: *graceful finish* (answer at the step limit) and
-  *value hints* (on an empty tool result, tell the model which spelling of a value the data uses).
+- Opt-in agent variants in `agents/agent_variants.py`: *graceful finish* (answer at the step limit),
+  *value hints* (on an empty tool result, tell the model which spelling of a value the data uses), and a
+  *guidance prompt* for tool choice and answer wording (`guided`; `hintguide` = value hints + guidance).
 - Support for the Texas A&M AI gateway (OpenAI-compatible) as agent and judge backend, plus small fixes
   (`agents/llm.py`, `evaluator/judge.py`).
 - Analysis and experiment scripts in `experiments/`, and the question sets used (`data/dev_fast`, `data/fast500`, …).

@@ -25,9 +25,10 @@ import json
 import logging
 import os
 
-from langchain_core.messages import AIMessage, HumanMessage
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from langchain_core.tools import StructuredTool
 from langgraph.errors import GraphRecursionError
+from langgraph.prebuilt import create_react_agent
 
 from agents.agent_interface import LangGraphReActAgent
 
@@ -192,9 +193,41 @@ class ValueHintAgent(LangGraphReActAgent):
             _QUERY.reset(token)
 
 
+# ----------------------------------------------------------------------------- E3: tool-choice + answer guidance
+# Targets GPT-5.5's remaining failure classes: wrong tool (near-duplicates, splitting the question into many small
+# calls), no tool call (asking the user to clarify), and "had the right tool output, answer judged wrong" (answers that
+# restate the question with claims the tool output does not contain, which the groundedness judge rejects).
+GUIDANCE_PROMPT = """You answer questions about a database by calling the tools provided.
+
+Choosing tools:
+- First look for ONE tool whose name and description cover the whole question. These tools are built to answer whole questions; combine several tools only if no single tool fits.
+- Before calling, compare the tools with the most similar names (for example a count vs a list, "by location" vs "by venue") and pick the one whose description matches exactly what is asked.
+- Always answer by using the tools. Never ask the user for more details; if something is ambiguous, make the most reasonable assumption and call the tool.
+
+Writing the final answer:
+- Give the answer in one or two sentences, using exactly the values the tool returned (numbers, names, lists).
+- Do not add explanations, assumptions, interpretations or details that are not in the tool output, and do not re-describe what the question asked in different words."""
+
+
+class GuidedAgent(LangGraphReActAgent):
+    """Official ReAct agent + a system message with tool-choice and answer guidance (E3)."""
+
+    def _build_agent(self, tools):
+        return create_react_agent(self._llm, tools, prompt=SystemMessage(content=GUIDANCE_PROMPT))
+
+
+class HintGuideAgent(ValueHintAgent):
+    """E2 value hints + E3 guidance (the combined setup)."""
+
+    def _build_agent(self, tools):
+        return create_react_agent(self._llm, tools, prompt=SystemMessage(content=GUIDANCE_PROMPT))
+
+
 VARIANTS = {
     "graceful": GracefulFinishAgent,
     "valuehint": ValueHintAgent,
+    "guided": GuidedAgent,
+    "hintguide": HintGuideAgent,
 }
 
 

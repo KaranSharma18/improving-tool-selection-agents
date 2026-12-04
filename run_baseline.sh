@@ -33,6 +33,7 @@
 #   SPLIT=dev|fast|quick|fast500   which question set (default dev)
 #   PROVIDER=gemini|tamu   gemini: Google AI Studio key in OPENAI_API_KEY
 #                          tamu:   TAMU_API_KEY + TAMU_BASE_URL in .env
+#   TAMU_KEY_VAR=NAME      use the key in .env variable NAME instead of TAMU_API_KEY (e.g. TAMU_API_KEY_2)
 #   JUDGE_BACKEND=groq|tamu  default: tamu when PROVIDER=tamu, else groq
 #   JUDGE_MODEL=...        TAMU judge model (default protected.gpt-4.1-mini)
 #   AGENT_TIMEOUT_SECONDS  per question (default 300 for dev, 120 for fast/quick)
@@ -80,6 +81,8 @@ cd "${VAKRA_DIR:-$HOME/vakra}" || exit 1
 # shellcheck disable=SC1091
 source .venv/bin/activate
 set -a; [[ -f .env ]] && source .env; set +a
+# Optional second TAMU key (agent + judge): TAMU_KEY_VAR=TAMU_API_KEY_2 -> use $TAMU_API_KEY_2 from .env
+[[ -n "${TAMU_KEY_VAR:-}" ]] && TAMU_API_KEY="${!TAMU_KEY_VAR:-}"
 
 export CAP PROVIDER MODEL SPLIT          # read by baseline_helpers.py report
 # Experiment agent variant (agents/agent_variants.py), e.g. AGENT_VARIANT=graceful. Empty = official agent.
